@@ -11,6 +11,12 @@ type Mark = { n: string; x: number; y: number; on: number[]; side: 'l' | 'r'; st
 const end = (i: number) => route.legs[i].split(' ').at(-1)!.split(',').map(Number);
 const start = route.legs[0].slice(1).split(' ')[0].split(',').map(Number);
 const [s1, s2, s3, fin] = [end(0), end(1), end(2), end(3)];
+// Nomi dei luoghi come nei testi della pagina
+const names: Record<string, Partial<Record<Lang, string>>> = {
+  'San Pietro': { es: 'San Pedro', en: 'St Peter’s' },
+  'Piramide Cestia': { es: 'Pirámide', en: 'Pyramid' },
+  'Foro Italico': { es: 'Foro Itálico' },
+};
 const marks: Mark[] = [
   { n: places[0], x: start[0], y: start[1], on: [0, 1], side: 'r', stop: true },
   { n: places[1], x: s1[0], y: s1[1], on: [0, 1, 2], side: 'l', stop: true },
@@ -35,7 +41,7 @@ const marks: Mark[] = [
     <g class="legs">{route.legs.map((d, i) => <path class={`line line--${i + 1}`} d={d} pathLength="1" />)}</g>
     {marks.map((m) => (
       <g class:list={['mark', { stop: m.stop }]} data-on={m.on.join(' ')} data-x={m.x} data-y={m.y} transform={`translate(${m.x} ${m.y})`}>
-        <circle /><text class={m.side}>{m.n}</text>
+        <circle /><text class={m.side}>{names[m.n]?.[lang] ?? m.n}</text>
       </g>
     ))}
     <rect class="baton" x="-15" y="-5" width="30" height="10" rx="5" />
@@ -89,7 +95,7 @@ const marks: Mark[] = [
     const x0 = Math.min(...boxes.map((b) => b[0])), y0 = Math.min(...boxes.map((b) => b[1]));
     boxes.unshift([x0, y0, Math.max(...boxes.map((b) => b[0] + b[2])) - x0, Math.max(...boxes.map((b) => b[1] + b[3])) - y0]);
 
-    let W = 1, H = 1, active = -1, raf = 0, last = 0, replay = -1;
+    let W = 1, H = 1, active = -1, raf = 0, last = 0;
     let intro = still.matches ? 1 : 0;           // la prima volta il percorso si disegna da solo
     let pos = still.matches ? 4 : 0;             // avanzamento 0..4 (una unità per frazione)
     let cam: number[] | null = null;             // [centro x, centro y, unità per pixel]
@@ -130,9 +136,9 @@ const marks: Mark[] = [
     };
     const setActive = (leg: number) => {
       if (leg === active) return;
+      // Dalla mappa intera a una frazione: il testimone riparte dal suo inizio, senza riavvolgersi
+      if (active === 0 && !still.matches) { pos = leg - 1; intro = 1; }
       active = leg;
-      if (leg === replay && !still.matches) { pos = leg - 1; intro = 1; }
-      replay = -1;
       // Mappa bassa (telefono): nella vista intera i nomi si accavallano, restano i soli punti
       svg.classList.toggle('plain', leg === 0 && H < 480);
       marks.forEach((m) => { m.style.opacity = m.dataset.on!.split(' ').includes(String(leg)) ? '1' : '0'; });
@@ -147,8 +153,11 @@ const marks: Mark[] = [
       let moving = false;
       if (!still.matches) {
         if (leg === 0 && intro < 1) {
-          intro = Math.min(1, intro + dt / 3200);
-          pos = 4 * (1 - (1 - intro) ** 2.6); moving = true;
+          // Su telefono la mappa sta sotto la testata: il disegno parte quando si vede
+          if (root.getBoundingClientRect().top < innerHeight * 0.7) {
+            intro = Math.min(1, intro + dt / 3200);
+            pos = 4 * (1 - (1 - intro) ** 2.6); moving = true;
+          }
         } else {
           intro = 1;
           // Saltando a una frazione, il testimone riparte dal suo inizio e la corre in meno di un secondo
@@ -167,8 +176,6 @@ const marks: Mark[] = [
     };
     const wake = () => { if (!raf) raf = requestAnimationFrame(tick); };
     new ResizeObserver(([e]) => { W = e.contentRect.width; H = e.contentRect.height; cam = null; active = -1; wake(); }).observe(root);
-    // Chi sceglie una frazione dalla testata la vede correre dall'inizio
-    document.querySelectorAll('.picker a').forEach((a, i) => a.addEventListener('click', () => { replay = i + 1; }));
     addEventListener('scroll', wake, { passive: true });
     still.addEventListener('change', wake);
     root.classList.add('live');

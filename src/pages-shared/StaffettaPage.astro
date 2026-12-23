@@ -127,11 +127,20 @@ const kmValue = (km: string) => Number(km.replace(',', '.'));
   .leg .btn:hover { background: var(--cream); border-color: var(--cream); color: var(--ink); }
   .route-note { margin: 0; padding: 24px var(--gutter); background: var(--cream); border-top: 2px solid var(--ink); font-size: var(--fs-small); }
   @media (max-width: 959px) {
-    .map-col { position: sticky; top: var(--head); z-index: 2; height: 38svh; min-height: 250px; border-block: 2px solid var(--ink); }
-    .leg { min-height: 78svh; scroll-margin-top: calc(var(--head) + 38svh); }
+    .race { --map: max(38svh, 250px); }
+    .map-col { position: sticky; top: var(--head); z-index: 2; height: var(--map); border-block: 2px solid var(--ink); }
+    .leg { min-height: 78svh; scroll-margin-top: calc(var(--head) + var(--map)); }
+    /* Con la tastiera il pulsante non deve finire sotto la mappa */
+    .leg .btn { scroll-margin-top: calc(var(--head) + var(--map) + 16px); }
     .leg { padding-block: 32px; }
     .leg-km { margin-bottom: 20px; }
     .leg-note { margin-bottom: 24px; }
+  }
+  /* Telefono in orizzontale: non c'è spazio per tenere ferma la mappa */
+  @media (max-width: 959px) and (max-height: 560px) {
+    .race { --map: 0px; }
+    .map-col { position: relative; top: 0; height: 320px; }
+    .leg { min-height: 0; padding-block: 48px; }
   }
   @media (min-width: 960px) {
     .race { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); }

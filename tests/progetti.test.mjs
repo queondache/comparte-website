@@ -48,6 +48,7 @@ for (const lang of LANGS) {
     const note = page(PAGES[lang].staffetta).querySelector('.route-note');
     assert.ok(note.querySelector('a[href="https://www.openstreetmap.org/copyright"]'));
     assert.match(note.text, /2026/);
+    assert.match(note.text, /deve ancora confermare|todavía debe confirmar|have yet to confirm/);
   });
 
   test(`${lang}: la staffetta non pubblica prezzi`, () => {
