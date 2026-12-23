@@ -35,8 +35,8 @@ for (const lang of LANGS) {
       const p = page(path);
       const ogImage = p.querySelector('meta[property="og:image"]')?.getAttribute('content');
       assert.ok(ogImage && ogImage.startsWith(`${ABS}/og/`), `og:image mancante o non assoluto per ${path}: ${ogImage}`);
-      // Le pagine Cuba hanno la foto dedicata /og/cuba.jpg, tutte le altre ereditano /og/home.jpg
-      const expectedFile = key === 'cuba' ? '/og/cuba.jpg' : '/og/home.jpg';
+      // Cuba, El Bloqueo e staffetta hanno un'immagine dedicata, tutte le altre ereditano /og/home.jpg
+      const expectedFile = ['cuba', 'bloqueo', 'staffetta'].includes(key) ? `/og/${key}.jpg` : '/og/home.jpg';
       assert.ok(ogImage.endsWith(expectedFile), `og:image per ${path} dovrebbe finire con ${expectedFile}, è "${ogImage}"`);
       assert.equal(p.querySelector('meta[property="og:type"]')?.getAttribute('content'), 'website', `og:type mancante o errato per ${path}`);
       assert.equal(p.querySelector('meta[name="twitter:card"]')?.getAttribute('content'), 'summary_large_image', `twitter:card mancante o errato per ${path}`);

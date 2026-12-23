@@ -1,11 +1,11 @@
 ---
 import { t, type Lang } from '../i18n';
-interface Props { lang: Lang; limit?: number }
-const { lang, limit } = Astro.props;
+interface Props { lang: Lang; limit?: number; title?: string; list?: { q: string; a: string }[] }
+const { lang, limit, title, list } = Astro.props;
 const f = t(lang).faq;
-const items = limit ? f.items.slice(0, limit) : f.items;
+const items = list ?? (limit ? f.items.slice(0, limit) : f.items);
 ---
-<h2 id="faq-title">{f.title}</h2>
+<h2 id="faq-title">{title ?? f.title}</h2>
 <div class="faq">
   {items.map((it) => (
     <details>

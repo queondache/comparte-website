@@ -6,6 +6,10 @@
     "donaDescription": "Come sostenere Comparte: 5×1000 con il codice fiscale 97977810585 o bonifico a Banca Etica.",
     "cubaTitle": "Comparte a Cuba — Occhiali, medicine e materiale didattico all'Havana",
     "cubaDescription": "Da oltre 4 anni sosteniamo l'asilo per anziani di Belén e le scuole primarie dell'Havana con occhiali da vista, medicine e materiale didattico.",
+    "bloqueoTitle": "El Bloqueo, le sanzioni USA contro Cuba con le fonti | Comparte",
+    "bloqueoDescription": "El Bloqueo racconta oltre sessant'anni di sanzioni statunitensi contro Cuba, con la fonte accanto a ogni fatto. Comparte lo sostiene.",
+    "staffettaTitle": "Staffetta della Maratona di Roma 2027 con Comparte",
+    "staffettaDescription": "Domenica 14 marzo 2027 corri la staffetta della Maratona di Roma con Comparte: quattro persone, quattro frazioni da 8 a 12,5 km. Scrivici per partecipare.",
     "trasparenzaTitle": "Trasparenza — Comparte",
     "trasparenzaDescription": "Bilanci, rendiconti del 5×1000 e dati legali di Comparte.",
     "grazieTitle": "Grazie — Comparte",
@@ -21,7 +25,7 @@
     "newTab": "(si apre in una nuova scheda)",
     "source": "Fonte"
   },
-  "nav": { "progetti": "Cosa facciamo", "cuba": "Cuba", "chiSiamo": "Chi siamo", "trasparenza": "Trasparenza", "dona": "Dona" },
+  "nav": { "progetti": "Cosa facciamo", "cuba": "Cuba", "bloqueo": "El Bloqueo", "staffetta": "Staffetta", "chiSiamo": "Chi siamo", "trasparenza": "Trasparenza", "dona": "Dona" },
   "hero": {
     "eyebrow": "Dal 2018 nel Petén, in Guatemala",
     "title": "L'educazione cambia tutto",
@@ -54,6 +58,7 @@
     "title": "Cuba: occhiali, medicine e materiale didattico",
     "text": "All'Havana sosteniamo l'asilo per anziani di Belén e le scuole primarie della città e della provincia. Portiamo occhiali da vista, medicine e materiale didattico, dove il blocco rende difficile trovarli.",
     "ctaBloqueo": "El Bloqueo",
+    "ctaCuba": "Cosa facciamo a Cuba",
     "ctaDona": "Dona ora"
   },
   "impact": {
@@ -169,6 +174,159 @@
     "bloqueoCta": "Leggi El Bloqueo",
     "donateTitle": "Dona per Cuba e per il Petén",
     "photoAlt": "Consegna di medicine e materiali all'Havana"
+  },
+  "homeStaffetta": {
+    "title": "Corri la Maratona di Roma con noi",
+    "text": "Domenica 14 marzo 2027 la maratona si corre anche in quattro. Scegli la tua frazione, da 8 a 12,5 km, e sostieni quello che facciamo nel Petén e a Cuba.",
+    "cta": "Partecipa alla staffetta"
+  },
+  "bloqueoPage": {
+    "title": "Il bloqueo a Cuba è un crimine",
+    "lead": "El Bloqueo racconta oltre sessant'anni di sanzioni statunitensi. Accanto a ogni fatto c'è la sua fonte.",
+    "cta": "Vai a elbloqueo.it",
+    "url": "https://elbloqueo.it/it/",
+    "photoAlt": "Cuba e la Florida di notte dalla Stazione Spaziale Internazionale: la Florida è piena di luci, Cuba è quasi buia",
+    "labelFlorida": "Florida",
+    "labelCuba": "Cuba",
+    "credit": "Foto: NASA, 19 marzo 2025",
+    "factsTitle": "Tre fatti da cui partire",
+    "facts": [
+      {
+        "value": "1962",
+        "text": "Il 3 febbraio Kennedy firma la Proclamation 3447. Vieta di importare negli Stati Uniti qualsiasi merce cubana.",
+        "source": "National Archives",
+        "url": "https://www.archives.gov/federal-register/codification/proclamations/03447.html"
+      },
+      {
+        "value": "400",
+        "text": "Circa 400 pazienti dell'Istituto di Cardiologia dell'Havana nel 2025 non hanno ricevuto il pacemaker che serviva. È fabbricato negli Stati Uniti.",
+        "source": "Think Global Health",
+        "url": "https://www.thinkglobalhealth.org/article/cubas-health-care-buckles-under-fuel-blockade"
+      },
+      {
+        "value": "130",
+        "text": "Paesi che il 28 ottobre 2026 hanno votato all'ONU per la fine del bloqueo. I contrari sono 17, gli astenuti 25.",
+        "source": "Nazioni Unite, 28 ottobre 2026",
+        "url": "https://media.un.org/unifeed/en/asset/d367/d3670721"
+      }
+    ],
+    "findTitle": "Cosa trovi su elbloqueo.it",
+    "find": [
+      {
+        "name": "La storia",
+        "text": "I provvedimenti in ordine di data, dal 1961 a oggi.",
+        "url": "https://elbloqueo.it/it/storia/"
+      },
+      {
+        "name": "Le fonti",
+        "text": "I documenti da cui viene ogni cifra, sezione per sezione.",
+        "url": "https://elbloqueo.it/it/fonti/"
+      },
+      {
+        "name": "Cuba per il mondo",
+        "text": "La mappa dei paesi dove Cuba ha mandato medici e insegnanti.",
+        "url": "https://elbloqueo.it/it/cuba-per-il-mondo/"
+      }
+    ],
+    "whyTitle": "Perché lo sosteniamo",
+    "why": "All'Havana portiamo occhiali da vista, medicine e materiale didattico. Sono cose comuni, e lì mancano. El Bloqueo spiega da dove nasce quella mancanza.",
+    "whyCta": "Cosa facciamo a Cuba",
+    "endTitle": "Leggilo, controlla le fonti, fallo girare"
+  },
+  "staffettaPage": {
+    "title": "La Maratona di Roma si corre in quattro",
+    "lead": "Domenica 14 marzo 2027 forma una squadra per Comparte. Quattro persone, 42,195 km, una frazione a testa.",
+    "cta": "Scrivici per partecipare",
+    "ctaLegs": "Guarda le frazioni",
+    "legsTitle": "Scegli la tua frazione",
+    "legsCta": "Corro questa",
+    "km": "km",
+    "legs": [
+      {
+        "n": "Prima",
+        "km": "11",
+        "from": "Via dei Fori Imperiali",
+        "to": "Piazza di Monte Savello",
+        "note": "Si parte alle 9 circa."
+      },
+      {
+        "n": "Seconda",
+        "km": "12,5",
+        "from": "Piazza di Monte Savello",
+        "to": "Lungotevere Oberdan",
+        "note": "La più lunga."
+      },
+      {
+        "n": "Terza",
+        "km": "8",
+        "from": "Lungotevere Oberdan",
+        "to": "Viale XVII Olimpiade",
+        "note": "La più corta. Si corre già a 16 anni."
+      },
+      {
+        "n": "Quarta",
+        "km": "10,695",
+        "from": "Viale XVII Olimpiade",
+        "to": "Circo Massimo",
+        "note": "Quella del traguardo."
+      }
+    ],
+    "legsNote": "Le distanze sono quelle del 2027. I punti di cambio sono gli ultimi pubblicati: l'organizzazione deve ancora confermarli.",
+    "howTitle": "Come si partecipa",
+    "how": [
+      {
+        "t": "Scrivici",
+        "p": "Dicci se hai una squadra o se corri da solo, e quale frazione vuoi."
+      },
+      {
+        "t": "Fai la tua donazione",
+        "p": "Ti rispondiamo con la quota e i modi per versarla. È una donazione a Comparte."
+      },
+      {
+        "t": "Usa il codice",
+        "p": "Ti mandiamo un codice per iscriverti sul sito della maratona, entro il 6 marzo 2027."
+      }
+    ],
+    "emailLabel": "Oppure copia l'indirizzo",
+    "whereTitle": "Dove va la tua donazione",
+    "where": "Sostiene tutte le nostre attività: la formazione di docenti, ragazzi e comunità nel Petén, in Guatemala, e gli aiuti a Cuba.",
+    "whereCuba": "Cosa facciamo a Cuba",
+    "wherePeten": "Cosa facciamo nel Petén",
+    "whereReport": "Come usiamo i fondi",
+    "photoAlt": "Studenti del Centro Universitario de Petén, Guatemala",
+    "faqTitle": "Prima di iscriverti",
+    "faq": [
+      {
+        "q": "Posso partecipare senza una squadra?",
+        "a": "Sì. Scrivicelo nell'email. L'organizzazione cerca una squadra a chi è solo."
+      },
+      {
+        "q": "Quanti anni servono?",
+        "a": "Diciotto compiuti il giorno della gara. Per la terza frazione, quella da 8 km, ne bastano sedici."
+      },
+      {
+        "q": "Serve il certificato medico?",
+        "a": "Sì, basta quello per attività sportiva non agonistica. All'iscrizione dichiari di averlo."
+      },
+      {
+        "q": "Cosa comprende l'iscrizione?",
+        "a": "Pettorale con chip, maglia tecnica, medaglia, ristori, assicurazione, assistenza medica e deposito borse."
+      },
+      {
+        "q": "Dove si ritira il pettorale?",
+        "a": "All'Expo Village, dall'11 al 13 marzo 2027. La mattina della gara non si può più ritirare."
+      },
+      {
+        "q": "E se uno di noi si fa male prima?",
+        "a": "Potete sostituirlo avvisando l'organizzazione entro il 2 marzo 2027, con un supplemento. La quota già versata non si rimborsa."
+      }
+    ],
+    "official": "Comparte fa parte del Charity Program ufficiale della staffetta, che si chiama Zalando Run4Rome.",
+    "officialCta": "Leggi il regolamento",
+    "endTitle": "Ci vediamo ai Fori Imperiali",
+    "mailSubject": "Staffetta Maratona di Roma 2027",
+    "mailLeg": "frazione",
+    "mailBody": "Ciao Comparte,\nvorrei correre la staffetta del 14 marzo 2027.\n\nNome:\nHo già una squadra (sì/no, quanti siamo):\nFrazione preferita:\n"
   },
   "thanks": {
     "title": "Grazie",

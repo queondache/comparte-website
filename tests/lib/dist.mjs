@@ -5,9 +5,9 @@ import { parse } from 'node-html-parser';
 export const DIST = new URL('../../dist/', import.meta.url);
 export const LANGS = ['it', 'es', 'en'];
 export const PAGES = {
-  it: { home: '/', dona: '/dona/', cuba: '/cuba/', trasparenza: '/trasparenza/', grazie: '/grazie/' },
-  es: { home: '/es/', dona: '/es/dona/', cuba: '/es/cuba/', trasparenza: '/es/transparencia/', grazie: '/es/gracias/' },
-  en: { home: '/en/', dona: '/en/donate/', cuba: '/en/cuba/', trasparenza: '/en/transparency/', grazie: '/en/thank-you/' },
+  it: { home: '/', dona: '/dona/', cuba: '/cuba/', bloqueo: '/el-bloqueo/', staffetta: '/staffetta/', trasparenza: '/trasparenza/', grazie: '/grazie/' },
+  es: { home: '/es/', dona: '/es/dona/', cuba: '/es/cuba/', bloqueo: '/es/el-bloqueo/', staffetta: '/es/relevos/', trasparenza: '/es/transparencia/', grazie: '/es/gracias/' },
+  en: { home: '/en/', dona: '/en/donate/', cuba: '/en/cuba/', bloqueo: '/en/el-bloqueo/', staffetta: '/en/relay/', trasparenza: '/en/transparency/', grazie: '/en/thank-you/' },
 };
 
 export function file(path) {

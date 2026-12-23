@@ -6,6 +6,10 @@
     "donaDescription": "Cómo apoyar a Comparte: transferencia bancaria a Banca Etica y, si pagas impuestos en Italia, el 5×1000.",
     "cubaTitle": "Comparte en Cuba — Lentes, medicamentos y material didáctico en La Habana",
     "cubaDescription": "Desde hace más de 4 años apoyamos el hogar de ancianos de Belén y las escuelas primarias de La Habana con lentes graduados, medicamentos y material didáctico.",
+    "bloqueoTitle": "El Bloqueo, las sanciones de EE. UU. contra Cuba con sus fuentes | Comparte",
+    "bloqueoDescription": "El Bloqueo cuenta más de sesenta años de sanciones estadounidenses contra Cuba, con la fuente junto a cada hecho. Comparte lo apoya.",
+    "staffettaTitle": "Relevos del Maratón de Roma 2027 con Comparte",
+    "staffettaDescription": "El domingo 14 de marzo de 2027 corre los relevos del Maratón de Roma con Comparte: cuatro personas, cuatro tramos de 8 a 12,5 km. Escríbenos.",
     "trasparenzaTitle": "Transparencia — Comparte",
     "trasparenzaDescription": "Balances, informes del 5×1000 y datos legales de Comparte.",
     "grazieTitle": "Gracias — Comparte",
@@ -21,7 +25,7 @@
     "newTab": "(se abre en una pestaña nueva)",
     "source": "Fuente"
   },
-  "nav": { "progetti": "Qué hacemos", "cuba": "Cuba", "chiSiamo": "Quiénes somos", "trasparenza": "Transparencia", "dona": "Dona" },
+  "nav": { "progetti": "Qué hacemos", "cuba": "Cuba", "bloqueo": "El Bloqueo", "staffetta": "Relevos", "chiSiamo": "Quiénes somos", "trasparenza": "Transparencia", "dona": "Dona" },
   "hero": {
     "eyebrow": "Desde 2018 en Petén, Guatemala",
     "title": "La educación lo cambia todo",
@@ -54,6 +58,7 @@
     "title": "Cuba: lentes, medicamentos y material didáctico",
     "text": "En La Habana apoyamos el hogar de ancianos de Belén y las escuelas primarias de la ciudad y de la provincia. Llevamos lentes graduados, medicamentos y material didáctico, allí donde el bloqueo hace difícil conseguirlos.",
     "ctaBloqueo": "El Bloqueo",
+    "ctaCuba": "Qué hacemos en Cuba",
     "ctaDona": "Dona ahora"
   },
   "impact": {
@@ -169,6 +174,159 @@
     "bloqueoCta": "Lee El Bloqueo",
     "donateTitle": "Dona por Cuba y por Petén",
     "photoAlt": "Entrega de medicamentos y materiales en La Habana"
+  },
+  "homeStaffetta": {
+    "title": "Corre el Maratón de Roma con nosotros",
+    "text": "El domingo 14 de marzo de 2027 el maratón también se corre entre cuatro. Elige tu tramo, de 8 a 12,5 km, y apoya lo que hacemos en Petén y en Cuba.",
+    "cta": "Participa en los relevos"
+  },
+  "bloqueoPage": {
+    "title": "El bloqueo contra Cuba es un crimen",
+    "lead": "El Bloqueo cuenta más de sesenta años de sanciones estadounidenses. Junto a cada hecho está su fuente.",
+    "cta": "Ir a elbloqueo.it",
+    "url": "https://elbloqueo.it/es/",
+    "photoAlt": "Cuba y Florida de noche desde la Estación Espacial Internacional: Florida está llena de luces, Cuba está casi a oscuras",
+    "labelFlorida": "Florida",
+    "labelCuba": "Cuba",
+    "credit": "Foto: NASA, 19 de marzo de 2025",
+    "factsTitle": "Tres hechos para empezar",
+    "facts": [
+      {
+        "value": "1962",
+        "text": "El 3 de febrero Kennedy firma la Proclamation 3447. Prohíbe importar a Estados Unidos cualquier mercancía cubana.",
+        "source": "National Archives",
+        "url": "https://www.archives.gov/federal-register/codification/proclamations/03447.html"
+      },
+      {
+        "value": "400",
+        "text": "Unos 400 pacientes del Instituto de Cardiología de La Habana no recibieron en 2025 el marcapasos que necesitaban. Se fabrica en Estados Unidos.",
+        "source": "Think Global Health",
+        "url": "https://www.thinkglobalhealth.org/article/cubas-health-care-buckles-under-fuel-blockade"
+      },
+      {
+        "value": "130",
+        "text": "Países que el 28 de octubre de 2026 votaron en la ONU por el fin del bloqueo. En contra votaron 17 y se abstuvieron 25.",
+        "source": "Naciones Unidas, 28 de octubre de 2026",
+        "url": "https://media.un.org/unifeed/en/asset/d367/d3670721"
+      }
+    ],
+    "findTitle": "Qué encuentras en elbloqueo.it",
+    "find": [
+      {
+        "name": "La historia",
+        "text": "Las medidas por orden de fecha, desde 1961 hasta hoy.",
+        "url": "https://elbloqueo.it/es/historia/"
+      },
+      {
+        "name": "Las fuentes",
+        "text": "Los documentos de donde sale cada cifra, sección por sección.",
+        "url": "https://elbloqueo.it/es/fuentes/"
+      },
+      {
+        "name": "Cuba por el mundo",
+        "text": "El mapa de los países adonde Cuba envió médicos y maestros.",
+        "url": "https://elbloqueo.it/es/cuba-per-il-mondo/"
+      }
+    ],
+    "whyTitle": "Por qué lo apoyamos",
+    "why": "A La Habana llevamos lentes graduados, medicamentos y material didáctico. Son cosas comunes, y allí faltan. El Bloqueo explica de dónde viene esa falta.",
+    "whyCta": "Qué hacemos en Cuba",
+    "endTitle": "Léelo, revisa las fuentes, hazlo circular"
+  },
+  "staffettaPage": {
+    "title": "El Maratón de Roma se corre entre cuatro",
+    "lead": "El domingo 14 de marzo de 2027 forma un equipo por Comparte. Cuatro personas, 42,195 km, un tramo cada una.",
+    "cta": "Escríbenos para participar",
+    "ctaLegs": "Mira los tramos",
+    "legsTitle": "Elige tu tramo",
+    "legsCta": "Corro este",
+    "km": "km",
+    "legs": [
+      {
+        "n": "Primero",
+        "note": "Salida hacia las 9.",
+        "from": "Via dei Fori Imperiali",
+        "to": "Piazza di Monte Savello",
+        "km": "11"
+      },
+      {
+        "n": "Segundo",
+        "note": "El más largo.",
+        "from": "Piazza di Monte Savello",
+        "to": "Lungotevere Oberdan",
+        "km": "12,5"
+      },
+      {
+        "n": "Tercero",
+        "note": "El más corto. Se puede correr desde los 16 años.",
+        "from": "Lungotevere Oberdan",
+        "to": "Viale XVII Olimpiade",
+        "km": "8"
+      },
+      {
+        "n": "Cuarto",
+        "note": "El de la meta.",
+        "from": "Viale XVII Olimpiade",
+        "to": "Circo Massimo",
+        "km": "10,695"
+      }
+    ],
+    "legsNote": "Las distancias son las de 2027. Los puntos de relevo son los últimos publicados: la organización todavía debe confirmarlos.",
+    "howTitle": "Cómo participar",
+    "how": [
+      {
+        "t": "Escríbenos",
+        "p": "Cuéntanos si tienes equipo o si corres por tu cuenta, y qué tramo quieres."
+      },
+      {
+        "t": "Haz tu donación",
+        "p": "Te respondemos con la cuota y las formas de pago. Es una donación a Comparte."
+      },
+      {
+        "t": "Usa el código",
+        "p": "Te enviamos un código para inscribirte en el sitio del maratón, hasta el 6 de marzo de 2027."
+      }
+    ],
+    "emailLabel": "O copia la dirección",
+    "whereTitle": "Adónde va tu donación",
+    "where": "Apoya todas nuestras actividades: la formación de docentes, jóvenes y comunidades en Petén, Guatemala, y la ayuda a Cuba.",
+    "whereCuba": "Qué hacemos en Cuba",
+    "wherePeten": "Qué hacemos en Petén",
+    "whereReport": "Cómo usamos los fondos",
+    "photoAlt": "Estudiantes del Centro Universitario de Petén, Guatemala",
+    "faqTitle": "Antes de inscribirte",
+    "faq": [
+      {
+        "q": "¿Puedo participar sin equipo?",
+        "a": "Sí. Dínoslo en el correo. La organización busca equipo a quien no lo tiene."
+      },
+      {
+        "q": "¿Qué edad hay que tener?",
+        "a": "Dieciocho años cumplidos el día de la carrera. Para el tercer tramo, el de 8 km, bastan dieciséis."
+      },
+      {
+        "q": "¿Hace falta un certificado médico?",
+        "a": "Sí, basta uno de aptitud deportiva no competitiva. Al inscribirte declaras que lo tienes."
+      },
+      {
+        "q": "¿Qué incluye la inscripción?",
+        "a": "Dorsal con chip, camiseta técnica, medalla, avituallamiento, seguro, asistencia médica y guardarropa."
+      },
+      {
+        "q": "¿Dónde se recoge el dorsal?",
+        "a": "En el Expo Village, del 11 al 13 de marzo de 2027. La mañana de la carrera ya no se entrega."
+      },
+      {
+        "q": "¿Y si alguien se lesiona antes?",
+        "a": "Pueden sustituirlo avisando a la organización hasta el 2 de marzo de 2027, con un suplemento. La cuota pagada no se reembolsa."
+      }
+    ],
+    "official": "Comparte forma parte del Charity Program oficial de los relevos, que se llaman Zalando Run4Rome.",
+    "officialCta": "Lee el reglamento (en italiano)",
+    "endTitle": "Nos vemos en los Foros Imperiales",
+    "mailSubject": "Relevos Maratón de Roma 2027",
+    "mailLeg": "tramo",
+    "mailBody": "Hola, Comparte:\nQuiero correr los relevos del 14 de marzo de 2027.\n\nNombre:\n¿Tengo equipo? (sí/no, cuántos somos):\nTramo preferido:\n"
   },
   "thanks": {
     "title": "Gracias",
