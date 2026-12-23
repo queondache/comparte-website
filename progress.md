@@ -1,9 +1,9 @@
 # Stato Comparte
 
-**In produzione:** sito Astro (PR #6, #7, #8), dal 28/09/2026.
+**In produzione:** sito Astro con pagine El Bloqueo e staffetta (PR #9), dal 23/12/2026.
 
-**A metà:** pagine El Bloqueo e staffetta, ramo `feat/bloqueo-staffetta`. Costruite e provate, review indipendente OK, in attesa dell'ok di Andrea.
+**Prossimo passo:** a febbraio 2027 ricontrollare i punti di cambio della staffetta su runromethemarathon.com.
 
-**Prossimo passo:** ok di Andrea, poi messa in produzione.
-
-**Aperto:** newsletter (ramo `feat/mailchimp-form`); punti di cambio della staffetta da ricontrollare a febbraio 2027; dopo il 14/03/2027 mettere `relay.open` a `false` e decidere cosa mostra la pagina staffetta.
+**Aperto**
+- Dopo il 14/03/2027: `relay.open` a `false` in `src/data/site.json` e decidere cosa mostra la pagina staffetta.
+- Newsletter: ramo `feat/mailchimp-form`.
