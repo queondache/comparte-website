@@ -1,0 +1,176 @@
+---
+// Mappa della staffetta: percorso vero di Roma (src/data/percorso.json, 1 unità = 10 m).
+// Senza JavaScript o con movimento ridotto resta la mappa intera, già completa.
+import route from '../data/percorso.json';
+import type { Lang } from '../i18n';
+interface Props { lang: Lang; km: string; places: string[] }
+const { lang, km, places } = Astro.props;
+const [bx, by, bw, bh] = route.box;
+// Punti: frazioni in cui si vedono (0 = mappa intera), lato dell'etichetta
+type Mark = { n: string; x: number; y: number; on: number[]; side: 'l' | 'r'; stop?: boolean };
+const end = (i: number) => route.legs[i].split(' ').at(-1)!.split(',').map(Number);
+const start = route.legs[0].slice(1).split(' ')[0].split(',').map(Number);
+const [s1, s2, s3, fin] = [end(0), end(1), end(2), end(3)];
+const marks: Mark[] = [
+  { n: places[0], x: start[0], y: start[1], on: [0, 1], side: 'r', stop: true },
+  { n: places[1], x: s1[0], y: s1[1], on: [0, 1, 2], side: 'l', stop: true },
+  { n: places[2], x: s2[0], y: s2[1], on: [0, 2, 3], side: 'r', stop: true },
+  { n: places[3], x: s3[0], y: s3[1], on: [0, 3, 4], side: 'r', stop: true },
+  { n: places[4], x: fin[0], y: fin[1], on: [0, 4], side: 'r', stop: true },
+  { n: 'Testaccio', x: 296, y: 743, on: [1], side: 'l' },
+  { n: 'Piramide Cestia', x: 339, y: 761, on: [1], side: 'r' },
+  { n: 'San Pietro', x: 143, y: 475, on: [2], side: 'l' },
+  { n: 'Castel Sant’Angelo', x: 218, y: 465, on: [2], side: 'r' },
+  { n: 'Foro Italico', x: 152, y: 125, on: [3], side: 'l' },
+  { n: 'Ponte Milvio', x: 223, y: 107, on: [3], side: 'r' },
+  { n: 'Piazza del Popolo', x: 301, y: 381, on: [4], side: 'r' },
+  { n: 'Piazza di Spagna', x: 350, y: 436, on: [4], side: 'r' },
+  { n: 'Piazza Venezia', x: 353, y: 545, on: [4], side: 'r' },
+];
+---
+<div class="map" data-relay-map data-lang={lang} aria-hidden="true">
+  <svg viewBox={`${bx - 60} ${by - 150} ${bw + 120} ${bh + 190}`} preserveAspectRatio="xMidYMid meet">
+    <g class="river">{route.river.map((d) => <path d={d} />)}</g>
+    <g class="ghost">{route.legs.map((d) => <path d={d} />)}</g>
+    <g class="legs">{route.legs.map((d, i) => <path class={`line line--${i + 1}`} d={d} pathLength="1" />)}</g>
+    {marks.map((m) => (
+      <g class:list={['mark', { stop: m.stop }]} data-on={m.on.join(' ')} data-x={m.x} data-y={m.y} transform={`translate(${m.x} ${m.y})`}>
+        <circle /><text class={m.side}>{m.n}</text>
+      </g>
+    ))}
+    <rect class="baton" x="-15" y="-5" width="30" height="10" rx="5" />
+  </svg>
+  <p class="count"><span data-count>{lang === 'en' ? '42.195' : '42,195'}</span> {km}</p>
+</div>
+<style>
+  .map { position: relative; height: 100%; background: var(--cream); color: var(--ink); overflow: hidden; }
+  /* --u = unità di mappa per pixel: tratti e testi restano della stessa misura quando l'inquadratura si stringe */
+  svg { --u: 1.15; position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .river path { stroke: color-mix(in srgb, var(--blue) 24%, var(--cream)); stroke-width: 11; }
+  .ghost path { stroke: color-mix(in srgb, var(--ink) 34%, var(--cream)); stroke-width: calc(2 * var(--u)); }
+  .line { stroke-width: calc(7 * var(--u)); transition: opacity .4s; }
+  .line--1 { stroke: var(--blue); }
+  .line--2 { stroke: var(--pink); }
+  .line--3 { stroke: var(--orange); }
+  .line--4 { stroke: var(--ink); }
+  .mark { transition: opacity .3s; }
+  .mark:not([data-on^='0']) { opacity: 0; }
+  .mark circle { r: calc(4 * var(--u)); fill: var(--ink); }
+  .mark.stop circle { r: calc(7 * var(--u)); fill: var(--cream); stroke: var(--ink); stroke-width: calc(3 * var(--u)); }
+  text { font-family: var(--font); font-size: calc(15px * var(--u)); font-weight: 700; fill: var(--ink); stroke: var(--cream); stroke-width: calc(5 * var(--u)); stroke-linejoin: round; paint-order: stroke; dominant-baseline: central; }
+  svg:global(.plain) text { display: none; }
+  text.r { transform: translateX(calc(14px * var(--u))); }
+  text.l { transform: translateX(calc(-14px * var(--u))); text-anchor: end; }
+  .baton { display: none; fill: var(--ink); stroke: var(--cream); stroke-width: 3; }
+  .count { position: absolute; left: 0; top: 0; margin: 0; padding: clamp(12px, 2vw, 32px) 12px 10px clamp(16px, 2.4vw, 40px); background: var(--cream); font-weight: 700; font-size: var(--fs-h3); line-height: 1; font-variant-numeric: tabular-nums; }
+  .count span { font-size: clamp(40px, 5vw, 80px); font-weight: 800; letter-spacing: -.04em; line-height: .9; }
+  @media (max-width: 1199px) { text { font-size: calc(13px * var(--u)); } .line { stroke-width: calc(6 * var(--u)); } }
+  @media (max-width: 359px) { text { font-size: calc(11.5px * var(--u)); } }
+  @media (prefers-reduced-motion: no-preference) {
+    .map:global(.live) .baton { display: block; }
+  }
+</style>
+<script>
+  const root = document.querySelector<HTMLElement>('[data-relay-map]');
+  const panels = [...document.querySelectorAll<HTMLElement>('[data-leg]')];
+  if (root && panels.length === 4) {
+    const svg = root.querySelector('svg')!;
+    const lines = [...root.querySelectorAll<SVGPathElement>('.line')];
+    const marks = [...root.querySelectorAll<SVGGElement>('.mark')];
+    const baton = root.querySelector<SVGRectElement>('.baton')!;
+    const count = root.querySelector<HTMLElement>('[data-count]')!;
+    const KM = [0, 11, 23.5, 31.5, 42.195];
+    const lang = root.dataset.lang!;
+    const still = matchMedia('(prefers-reduced-motion: reduce)');
+    const lens = lines.map((l) => l.getTotalLength());
+    // Riquadro di ogni frazione; il primo è la mappa intera
+    const boxes = lines.map((l) => l.getBBox()).map((b) => [b.x, b.y, b.width, b.height]);
+    const x0 = Math.min(...boxes.map((b) => b[0])), y0 = Math.min(...boxes.map((b) => b[1]));
+    boxes.unshift([x0, y0, Math.max(...boxes.map((b) => b[0] + b[2])) - x0, Math.max(...boxes.map((b) => b[1] + b[3])) - y0]);
+
+    let W = 1, H = 1, active = -1, raf = 0, last = 0, replay = -1;
+    let intro = still.matches ? 1 : 0;           // la prima volta il percorso si disegna da solo
+    let pos = still.matches ? 4 : 0;             // avanzamento 0..4 (una unità per frazione)
+    let cam: number[] | null = null;             // [centro x, centro y, unità per pixel]
+
+    const frame = (i: number) => {
+      const small = W < 560;
+      const [x, y, w, h] = boxes[i];
+      const top = small ? 80 : 120, padX = W < 340 ? 118 : small ? 96 : 130, padY = small ? 24 : 56;
+      const u = Math.max(w / Math.max(80, W - padX * 2), h / Math.max(80, H - top - padY));
+      // Nella vista intera i nomi stanno quasi tutti a destra: l'inquadratura si sposta un po'
+      return [x + w / 2 + (i === 0 && H >= 480 ? 22 * u : 0), y + h / 2 - ((top - padY) / 2) * u, u];
+    };
+    // Frazione attiva e quanto ne è stata percorsa: conta la linea al 70% dello schermo
+    const read = () => {
+      const ref = innerHeight * 0.7;
+      let leg = 0, p = 4;
+      panels.forEach((el, i) => {
+        const r = el.getBoundingClientRect();
+        if (r.top <= ref) { leg = i + 1; p = i + Math.min(1, Math.max(0, (ref - r.top) / (r.height * 0.62))); }
+      });
+      return { leg, p };
+    };
+    const paint = () => {
+      const [cx, cy, u] = cam!;
+      baton.style.opacity = pos >= 3.999 ? '0' : '1'; // al traguardo resta il cerchio dell'arrivo
+      svg.setAttribute('viewBox', `${cx - (W * u) / 2} ${cy - (H * u) / 2} ${W * u} ${H * u}`);
+      svg.style.setProperty('--u', String(u));
+      lines.forEach((l, i) => {
+        const p = Math.min(1, Math.max(0, pos - i));
+        l.style.strokeDasharray = p >= 1 ? 'none' : `${p} 2`;
+        l.style.visibility = p > 0 ? 'visible' : 'hidden';
+      });
+      const i = Math.min(3, Math.floor(pos)), at = (pos - i) * lens[i];
+      const a = lines[i].getPointAtLength(Math.max(0, at - 4)), b = lines[i].getPointAtLength(Math.min(lens[i], at + 4)), c = lines[i].getPointAtLength(at);
+      baton.setAttribute('transform', `translate(${c.x} ${c.y}) rotate(${(Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI}) scale(${u})`);
+      const done = pos >= 3.999;
+      count.textContent = (done ? 42.195 : KM[i] + (pos - i) * (KM[i + 1] - KM[i])).toLocaleString(lang, { minimumFractionDigits: done ? 3 : 1, maximumFractionDigits: done ? 3 : 1 });
+    };
+    const setActive = (leg: number) => {
+      if (leg === active) return;
+      active = leg;
+      if (leg === replay && !still.matches) { pos = leg - 1; intro = 1; }
+      replay = -1;
+      // Mappa bassa (telefono): nella vista intera i nomi si accavallano, restano i soli punti
+      svg.classList.toggle('plain', leg === 0 && H < 480);
+      marks.forEach((m) => { m.style.opacity = m.dataset.on!.split(' ').includes(String(leg)) ? '1' : '0'; });
+      lines.forEach((l, i) => { l.style.opacity = leg === 0 || leg === i + 1 ? '1' : '.28'; });
+    };
+    const tick = (now: number) => {
+      const dt = Math.min(64, now - (last || now)); last = now;
+      const { leg, p } = read();
+      setActive(leg);
+      const goal = frame(still.matches ? 0 : leg);
+      if (still.matches || !cam) { cam = goal; if (still.matches) pos = 4; }
+      let moving = false;
+      if (!still.matches) {
+        if (leg === 0 && intro < 1) {
+          intro = Math.min(1, intro + dt / 3200);
+          pos = 4 * (1 - (1 - intro) ** 2.6); moving = true;
+        } else {
+          intro = 1;
+          // Saltando a una frazione, il testimone riparte dal suo inizio e la corre in meno di un secondo
+          if (leg > 0 && pos < leg - 1) pos = leg - 1;
+          pos += Math.min((p - pos) * (1 - Math.exp(-dt / 110)), dt / 800);
+          if (Math.abs(p - pos) < 0.0006) pos = p; else moving = true;
+        }
+        const kc = 1 - Math.exp(-dt / 190);
+        cam = cam.map((v, i) => v + (goal[i] - v) * kc);
+        if (cam.some((v, i) => Math.abs(goal[i] - v) > (i === 2 ? 0.0005 : 0.05))) moving = true; else cam = goal;
+      }
+      paint();
+      // Il ciclo si ferma da solo quando non c'è più nulla da muovere
+      raf = moving ? requestAnimationFrame(tick) : 0;
+      if (!raf) last = 0;
+    };
+    const wake = () => { if (!raf) raf = requestAnimationFrame(tick); };
+    new ResizeObserver(([e]) => { W = e.contentRect.width; H = e.contentRect.height; cam = null; active = -1; wake(); }).observe(root);
+    // Chi sceglie una frazione dalla testata la vede correre dall'inizio
+    document.querySelectorAll('.picker a').forEach((a, i) => a.addEventListener('click', () => { replay = i + 1; }));
+    addEventListener('scroll', wake, { passive: true });
+    still.addEventListener('change', wake);
+    root.classList.add('live');
+  }
+</script>
