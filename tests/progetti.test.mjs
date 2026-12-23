@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { page, html, visibleText, LANGS, PAGES, DIST } from './lib/dist.mjs';
 
+const site = JSON.parse(readFileSync(new URL('../src/data/site.json', import.meta.url), 'utf8'));
 const load = (l) => JSON.parse(readFileSync(new URL(`../src/i18n/${l}.json`, import.meta.url), 'utf8'));
 
 for (const lang of LANGS) {
@@ -39,10 +40,11 @@ for (const lang of LANGS) {
     assert.doesNotMatch(visibleText(html(PAGES[lang].staffetta)), /€|\beuros?\b|\bEUR\b/i);
   });
 
-  test(`${lang}: home e menu portano alla staffetta`, () => {
+  test(`${lang}: home e menu mostrano la staffetta solo con relay.open`, () => {
     const p = page(PAGES[lang].home);
-    assert.ok(p.querySelector(`#staffetta a[href="${PAGES[lang].staffetta}"]`));
-    for (const key of ['bloqueo', 'staffetta']) assert.ok(p.querySelector(`header nav a[href="${PAGES[lang][key]}"]`), key);
+    assert.equal(!!p.querySelector(`#staffetta a[href="${PAGES[lang].staffetta}"]`), site.relay.open, 'blocco in home');
+    assert.equal(!!p.querySelector(`header nav a[href="${PAGES[lang].staffetta}"]`), site.relay.open, 'voce di menu');
+    assert.ok(p.querySelector(`header nav a[href="${PAGES[lang].bloqueo}"]`));
   });
 
   test(`${lang}: testi nuovi senza lineette lunghe né punti esclamativi`, () => {
