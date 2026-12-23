@@ -36,6 +36,21 @@ for (const lang of LANGS) {
     }
   });
 
+  test(`${lang}: la mappa ha le 4 frazioni e ogni tratto della testata porta alla sua`, () => {
+    const p = page(PAGES[lang].staffetta);
+    assert.equal(p.querySelectorAll('[data-relay-map] .line').length, 4);
+    const picks = p.querySelectorAll('.picker a');
+    assert.equal(picks.length, 4);
+    picks.forEach((a, i) => assert.equal(p.querySelector(a.getAttribute('href'))?.getAttribute('data-leg'), String(i + 1)));
+  });
+
+  test(`${lang}: la mappa dichiara la fonte e che il percorso 2027 non è confermato`, () => {
+    const note = page(PAGES[lang].staffetta).querySelector('.route-note');
+    assert.ok(note.querySelector('a[href="https://www.openstreetmap.org/copyright"]'));
+    assert.match(note.text, /2026/);
+    assert.match(note.text, /deve ancora confermare|todavía debe confirmar|have yet to confirm/);
+  });
+
   test(`${lang}: la staffetta non pubblica prezzi`, () => {
     assert.doesNotMatch(visibleText(html(PAGES[lang].staffetta)), /€|\beuros?\b|\bEUR\b/i);
   });

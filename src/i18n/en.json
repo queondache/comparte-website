@@ -244,34 +244,36 @@
     "legs": [
       {
         "n": "First",
-        "note": "Starts at about 9 am.",
+        "via": "You pass Piazza Venezia, the Pyramid and Testaccio.", "note": "Starts at about 9 am.",
         "from": "Via dei Fori Imperiali",
         "to": "Piazza di Monte Savello",
         "km": "11"
       },
       {
         "n": "Second",
-        "note": "The longest.",
+        "via": "You pass St Peter's and Prati.", "note": "The longest.",
         "from": "Piazza di Monte Savello",
         "to": "Lungotevere Oberdan",
         "km": "12.5"
       },
       {
         "n": "Third",
-        "note": "The shortest. Open to runners from age 16.",
+        "via": "You pass the Foro Italico and run along the Tiber.", "note": "The shortest. Open to runners from age 16.",
         "from": "Lungotevere Oberdan",
         "to": "Viale XVII Olimpiade",
         "km": "8"
       },
       {
         "n": "Fourth",
-        "note": "The one with the finish line.",
+        "via": "You pass Piazza del Popolo, Piazza di Spagna and Piazza Venezia.", "note": "The one with the finish line.",
         "from": "Viale XVII Olimpiade",
         "to": "Circo Massimo",
         "km": "10.695"
       }
     ],
-    "legsNote": "Distances are for 2027. The changeover points are the latest published: the organisers have yet to confirm them.",
+    "legsNote": "Distances are for 2027. The map follows the 2026 course, the latest published: the organisers have yet to confirm the route and the changeover points.",
+    "mapCredit": "Map data:",
+    "legId": "leg",
     "howTitle": "How to take part",
     "how": [
       {

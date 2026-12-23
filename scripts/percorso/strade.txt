@@ -1,0 +1,147 @@
+via dei fori imperiali
+piazza venezia
+via del teatro di marcello
+via luigi petroselli
+bocca della verita
+santa maria in cosmedin
+lungotevere aventino
+piazza dell emporio
+via marmorata
+persichetti
+piazzale ostiense
+viale marco polo
+cristoforo colombo
+circonvallazione ostiense
+settimia spizzichino
+via ostiense
+porto fluviale
+ponte dell industria
+antonio pacinotti
+piazzale della radio
+giovanni volpato
+via portuense
+ettore rolli
+stradivari
+ponte testaccio
+battista marzi
+aldo manuzio
+franklin
+via galvani
+zabaglia
+santa maria liberatrice
+giovanni branca
+via marmorata
+piazza dell emporio
+lungotevere aventino
+pierleoni
+monte savello
+lungotevere .*cenci
+vallati
+tebaldi
+sangallo
+fiorentini
+pasquale paoli
+ponte vittorio emanuele
+san pio x
+via della conciliazione
+largo del colonnato
+via dei corridori
+borgo sant angelo
+via di porta castello
+largo di porta castello
+vitelleschi
+properzio
+via crescenzio
+piazza cavour
+vittoria colonna
+ponte cavour
+lungotevere in augusta
+ponte regina margherita
+cola di rienzo
+piazza del risorgimento
+bastioni di michelangelo
+via leone iv
+viale giulio cesare
+via fornovo
+viale delle milizie
+largo trionfale
+andrea doria
+piazzale degli eroi
+circonvallazione trionfale
+circonvallazione clodia
+piazzale clodio
+viale .*mazzini
+piazza .*mazzini
+via oslavia
+piazza bainsizza
+viale carso
+piazza del fante
+monte zebio
+prestinari
+piazza monte ?grappa
+oberdan
+lungotevere della vittoria
+maresciallo giardino
+viale dei gladiatori
+morra di lavriano
+maresciallo cadorna
+lauro de bosis
+maresciallo diaz
+paolo boselli
+piazzale della farnesina
+antonino di san giuliano
+maresciallo diaz
+lauro de bosis
+maresciallo cadorna
+ponte della musica
+lungotevere flaminio
+thaon di revel
+salvo d acquisto
+acqua acetosa
+via venezuela
+via india
+xvii olimpiade
+viale tiziano
+piazza apollodoro
+via flaminia
+viale del vignola
+della francesca
+pannini
+pinturicchio
+gentile da fabriano
+lungotevere flaminio
+delle belle arti
+lungotevere delle navi
+arnaldo da brescia
+passeggiata di ripetta
+augusto imperatore
+via dei pontefici
+via del corso
+piazza del popolo
+via del babuino
+piazza di spagna
+due macelli
+largo del tritone
+via del tritone
+via del corso
+goldoni
+fontanella
+piazza borghese
+via del clementino
+piazza nicosia
+monte brianzo
+zanardelli
+tor sanguigna
+cinque lune
+corso del rinascimento
+andrea della valle
+corso vittorio emanuele
+torre argentina
+piazza del gesu
+via del plebiscito
+piazza venezia
+via del teatro di marcello
+via luigi petroselli
+bocca della verita
+via della greca
+ara massima

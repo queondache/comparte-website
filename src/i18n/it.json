@@ -247,31 +247,33 @@
         "km": "11",
         "from": "Via dei Fori Imperiali",
         "to": "Piazza di Monte Savello",
-        "note": "Si parte alle 9 circa."
+        "via": "Passi da Piazza Venezia, dalla Piramide e da Testaccio.", "note": "Si parte alle 9 circa."
       },
       {
         "n": "Seconda",
         "km": "12,5",
         "from": "Piazza di Monte Savello",
         "to": "Lungotevere Oberdan",
-        "note": "La più lunga."
+        "via": "Passi da San Pietro e da Prati.", "note": "La più lunga."
       },
       {
         "n": "Terza",
         "km": "8",
         "from": "Lungotevere Oberdan",
         "to": "Viale XVII Olimpiade",
-        "note": "La più corta. Si corre già a 16 anni."
+        "via": "Passi dal Foro Italico e corri lungo il Tevere.", "note": "La più corta. Si corre già a 16 anni."
       },
       {
         "n": "Quarta",
         "km": "10,695",
         "from": "Viale XVII Olimpiade",
         "to": "Circo Massimo",
-        "note": "Quella del traguardo."
+        "via": "Passi da Piazza del Popolo, Piazza di Spagna e Piazza Venezia.", "note": "Quella del traguardo."
       }
     ],
-    "legsNote": "Le distanze sono quelle del 2027. I punti di cambio sono gli ultimi pubblicati: l'organizzazione deve ancora confermarli.",
+    "legsNote": "Le distanze sono quelle del 2027. La mappa segue il percorso del 2026, l'ultimo pubblicato: l'organizzazione deve ancora confermare tracciato e punti di cambio.",
+    "mapCredit": "Dati della mappa:",
+    "legId": "frazione",
     "howTitle": "Come si partecipa",
     "how": [
       {

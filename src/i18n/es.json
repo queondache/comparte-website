@@ -244,34 +244,36 @@
     "legs": [
       {
         "n": "Primero",
-        "note": "Salida hacia las 9.",
+        "via": "Pasas por Piazza Venezia, la Pirámide y Testaccio.", "note": "Salida hacia las 9.",
         "from": "Via dei Fori Imperiali",
         "to": "Piazza di Monte Savello",
         "km": "11"
       },
       {
         "n": "Segundo",
-        "note": "El más largo.",
+        "via": "Pasas por San Pedro y Prati.", "note": "El más largo.",
         "from": "Piazza di Monte Savello",
         "to": "Lungotevere Oberdan",
         "km": "12,5"
       },
       {
         "n": "Tercero",
-        "note": "El más corto. Se puede correr desde los 16 años.",
+        "via": "Pasas por el Foro Itálico y corres junto al Tíber.", "note": "El más corto. Se puede correr desde los 16 años.",
         "from": "Lungotevere Oberdan",
         "to": "Viale XVII Olimpiade",
         "km": "8"
       },
       {
         "n": "Cuarto",
-        "note": "El de la meta.",
+        "via": "Pasas por Piazza del Popolo, Piazza di Spagna y Piazza Venezia.", "note": "El de la meta.",
         "from": "Viale XVII Olimpiade",
         "to": "Circo Massimo",
         "km": "10,695"
       }
     ],
-    "legsNote": "Las distancias son las de 2027. Los puntos de relevo son los últimos publicados: la organización todavía debe confirmarlos.",
+    "legsNote": "Las distancias son las de 2027. El mapa sigue el recorrido de 2026, el último publicado: la organización todavía debe confirmar el trazado y los puntos de relevo.",
+    "mapCredit": "Datos del mapa:",
+    "legId": "tramo",
     "howTitle": "Cómo participar",
     "how": [
       {
