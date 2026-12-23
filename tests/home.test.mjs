@@ -44,9 +44,10 @@ for (const lang of LANGS) {
     });
   });
 
-  test(`${lang}: blocco Cuba con El Bloqueo → pagina cuba e Dona ora → #dona`, () => {
+  test(`${lang}: blocco Cuba porta a El Bloqueo, alla pagina Cuba e a #dona`, () => {
     const links = page(path).querySelectorAll('#cuba a').map((a) => a.getAttribute('href'));
     assert.ok(links.includes(PAGES[lang].cuba), `link a ${PAGES[lang].cuba} mancante: ${links}`);
+    assert.ok(links.includes(PAGES[lang].bloqueo), `link a ${PAGES[lang].bloqueo} mancante: ${links}`);
     assert.ok(links.includes('#dona'), 'Dona ora deve portare a #dona');
   });
 

@@ -9,6 +9,10 @@
   "cardLink": "https://pay.sumup.com/b2c/QPE9G8BD",
   "mailchimpAction": "",
   "mailchimpHoneypot": "",
+  "relay": {
+    "open": true,
+    "rulesUrl": "https://www.runromethemarathon.com/wp-content/uploads/2026/11/Regolamento-Staffetta-Run4Rome27_ITA.pdf"
+  },
   "social": {
     "instagram": "https://www.instagram.com/comparteonlus/",
     "facebook": "https://www.facebook.com/comparteonlus/",

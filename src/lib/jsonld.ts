@@ -38,5 +38,25 @@ export function buildJsonLd(lang: Lang, pageKey: PageKey): object[] {
       mainEntity: items.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })),
     });
   }
+  if (pageKey === 'staffetta') {
+    const s = d.staffettaPage;
+    out.push({
+      '@context': 'https://schema.org',
+      '@type': 'SportsEvent',
+      name: 'Zalando Run4Rome 2027',
+      description: s.lead,
+      inLanguage: lang,
+      startDate: '2027-03-14T09:00:00+01:00',
+      location: { '@type': 'Place', name: 'Via dei Fori Imperiali', address: { '@type': 'PostalAddress', addressLocality: 'Roma', addressCountry: 'IT' } },
+      organizer: { '@type': 'Organization', name: 'Run Rome The Marathon', url: 'https://www.runromethemarathon.com/' },
+      url: SITE_URL + routes[lang].staffetta,
+    });
+    out.push({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      inLanguage: lang,
+      mainEntity: s.faq.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })),
+    });
+  }
   return out;
 }

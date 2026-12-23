@@ -6,6 +6,10 @@
     "donaDescription": "How to support Comparte: bank transfer to Banca Etica and, if you pay taxes in Italy, the 5×1000.",
     "cubaTitle": "Comparte in Cuba — Glasses, medicines and educational materials in Havana",
     "cubaDescription": "For more than 4 years we have supported the Belén home for the elderly and primary schools in Havana with prescription glasses, medicines and educational materials.",
+    "bloqueoTitle": "El Bloqueo, US sanctions on Cuba with sources | Comparte",
+    "bloqueoDescription": "El Bloqueo tells the story of more than sixty years of US sanctions on Cuba, with a source next to every fact. Comparte supports it.",
+    "staffettaTitle": "Rome Marathon Relay 2027 with Comparte",
+    "staffettaDescription": "On Sunday 14 March 2027, run the Rome Marathon relay with Comparte: four people, four legs from 8 to 12.5 km. Write to us to take part.",
     "trasparenzaTitle": "Transparency — Comparte",
     "trasparenzaDescription": "Financial statements, 5×1000 reports and legal details of Comparte.",
     "grazieTitle": "Thank you — Comparte",
@@ -21,7 +25,7 @@
     "newTab": "(opens in a new tab)",
     "source": "Source"
   },
-  "nav": { "progetti": "What we do", "cuba": "Cuba", "chiSiamo": "About us", "trasparenza": "Transparency", "dona": "Donate" },
+  "nav": { "progetti": "What we do", "cuba": "Cuba", "bloqueo": "El Bloqueo", "staffetta": "Relay", "chiSiamo": "About us", "trasparenza": "Transparency", "dona": "Donate" },
   "hero": {
     "eyebrow": "In Petén, Guatemala, since 2018",
     "title": "Education changes everything",
@@ -54,6 +58,7 @@
     "title": "Cuba: glasses, medicines and educational materials",
     "text": "In Havana we support the Belén home for the elderly and primary schools in the city and the province. We bring prescription glasses, medicines and educational materials where the embargo makes them hard to find.",
     "ctaBloqueo": "El Bloqueo",
+    "ctaCuba": "What we do in Cuba",
     "ctaDona": "Donate now"
   },
   "impact": {
@@ -169,6 +174,159 @@
     "bloqueoCta": "Read El Bloqueo",
     "donateTitle": "Donate for Cuba and Petén",
     "photoAlt": "Delivery of medicines and supplies in Havana"
+  },
+  "homeStaffetta": {
+    "title": "Run the Rome Marathon with us",
+    "text": "On Sunday 14 March 2027 you can also run the marathon as a team of four. Choose your leg, from 8 to 12.5 km, and support our work in Petén and Cuba.",
+    "cta": "Join the relay"
+  },
+  "bloqueoPage": {
+    "title": "The bloqueo against Cuba is a crime",
+    "lead": "El Bloqueo tells the story of more than sixty years of US sanctions. Every fact has its source beside it.",
+    "cta": "Go to elbloqueo.it",
+    "url": "https://elbloqueo.it/en/",
+    "photoAlt": "Cuba and Florida at night from the International Space Station: Florida is covered in lights, Cuba is almost dark",
+    "labelFlorida": "Florida",
+    "labelCuba": "Cuba",
+    "credit": "Photo: NASA, 19 March 2025",
+    "factsTitle": "Three facts to start from",
+    "facts": [
+      {
+        "value": "1962",
+        "text": "On 3 February Kennedy signs Proclamation 3447. It bans the import of any Cuban goods into the United States.",
+        "source": "National Archives",
+        "url": "https://www.archives.gov/federal-register/codification/proclamations/03447.html"
+      },
+      {
+        "value": "400",
+        "text": "About 400 patients at Havana's Institute of Cardiology did not get the pacemaker they needed in 2025. It is made in the United States.",
+        "source": "Think Global Health",
+        "url": "https://www.thinkglobalhealth.org/article/cubas-health-care-buckles-under-fuel-blockade"
+      },
+      {
+        "value": "130",
+        "text": "Countries that voted at the UN on 28 October 2026 to end the bloqueo. 17 voted against and 25 abstained.",
+        "source": "United Nations, 28 October 2026",
+        "url": "https://media.un.org/unifeed/en/asset/d367/d3670721"
+      }
+    ],
+    "findTitle": "What you will find on elbloqueo.it",
+    "find": [
+      {
+        "name": "The history",
+        "text": "The measures in date order, from 1961 to today.",
+        "url": "https://elbloqueo.it/en/history/"
+      },
+      {
+        "name": "The sources",
+        "text": "The documents behind every figure, section by section.",
+        "url": "https://elbloqueo.it/en/sources/"
+      },
+      {
+        "name": "Cuba for the world",
+        "text": "A map of the countries where Cuba has sent doctors and teachers.",
+        "url": "https://elbloqueo.it/en/cuba-per-il-mondo/"
+      }
+    ],
+    "whyTitle": "Why we support it",
+    "why": "We bring prescription glasses, medicines and educational materials to Havana. They are ordinary things, and they are missing there. El Bloqueo explains why.",
+    "whyCta": "What we do in Cuba",
+    "endTitle": "Read it, check the sources, pass it on"
+  },
+  "staffettaPage": {
+    "title": "Run the Rome Marathon as a team of four",
+    "lead": "On Sunday 14 March 2027, form a team for Comparte. Four people, 42.195 km, one leg each.",
+    "cta": "Write to us to take part",
+    "ctaLegs": "See the legs",
+    "legsTitle": "Choose your leg",
+    "legsCta": "I'll run this one",
+    "km": "km",
+    "legs": [
+      {
+        "n": "First",
+        "note": "Starts at about 9 am.",
+        "from": "Via dei Fori Imperiali",
+        "to": "Piazza di Monte Savello",
+        "km": "11"
+      },
+      {
+        "n": "Second",
+        "note": "The longest.",
+        "from": "Piazza di Monte Savello",
+        "to": "Lungotevere Oberdan",
+        "km": "12.5"
+      },
+      {
+        "n": "Third",
+        "note": "The shortest. Open to runners from age 16.",
+        "from": "Lungotevere Oberdan",
+        "to": "Viale XVII Olimpiade",
+        "km": "8"
+      },
+      {
+        "n": "Fourth",
+        "note": "The one with the finish line.",
+        "from": "Viale XVII Olimpiade",
+        "to": "Circo Massimo",
+        "km": "10.695"
+      }
+    ],
+    "legsNote": "Distances are for 2027. The changeover points are the latest published: the organisers have yet to confirm them.",
+    "howTitle": "How to take part",
+    "how": [
+      {
+        "t": "Write to us",
+        "p": "Tell us whether you have a team or are on your own, and which leg you want."
+      },
+      {
+        "t": "Make your donation",
+        "p": "We reply with the amount and the ways to pay. It is a donation to Comparte."
+      },
+      {
+        "t": "Use the code",
+        "p": "We send you a code to register on the marathon website, by 6 March 2027."
+      }
+    ],
+    "emailLabel": "Or copy the address",
+    "whereTitle": "Where your donation goes",
+    "where": "It supports all our work: training for teachers, young people and communities in Petén, Guatemala, and aid to Cuba.",
+    "whereCuba": "What we do in Cuba",
+    "wherePeten": "What we do in Petén",
+    "whereReport": "How we use the funds",
+    "photoAlt": "Students at the Centro Universitario de Petén, Guatemala",
+    "faqTitle": "Before you register",
+    "faq": [
+      {
+        "q": "Can I take part without a team?",
+        "a": "Yes. Tell us in your email. The organisers find a team for people on their own."
+      },
+      {
+        "q": "How old do I have to be?",
+        "a": "Eighteen on race day. For the third leg, the 8 km one, sixteen is enough."
+      },
+      {
+        "q": "Do I need a medical certificate?",
+        "a": "Yes, one for non-competitive sport is enough. When you register you declare that you have it."
+      },
+      {
+        "q": "What does registration include?",
+        "a": "A bib with timing chip, technical shirt, medal, refreshments, insurance, medical support and bag storage."
+      },
+      {
+        "q": "Where do I collect my bib?",
+        "a": "At the Expo Village, from 11 to 13 March 2027. Bibs are not handed out on race morning."
+      },
+      {
+        "q": "What if one of us gets injured?",
+        "a": "You can replace a runner by telling the organisers by 2 March 2027, for an extra fee. The amount already paid is not refunded."
+      }
+    ],
+    "official": "Comparte is part of the relay's official Charity Program. The relay is called Zalando Run4Rome.",
+    "officialCta": "Read the rules (in Italian)",
+    "endTitle": "See you at the Fori Imperiali",
+    "mailSubject": "Rome Marathon Relay 2027",
+    "mailLeg": "leg",
+    "mailBody": "Hello Comparte,\nI would like to run the relay on 14 March 2027.\n\nName:\nDo I have a team? (yes/no, how many of us):\nPreferred leg:\n"
   },
   "thanks": {
     "title": "Thank you",

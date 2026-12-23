@@ -2,7 +2,7 @@
 // spezzare una parola a metà o uscire dal bordo (320, 375, 768, 1440 px)
 import { chromium } from 'playwright';
 const base = process.argv[2] ?? 'http://localhost:4321';
-const paths = ['/', '/dona/', '/cuba/', '/trasparenza/', '/grazie/', '/es/', '/es/dona/', '/es/cuba/', '/es/transparencia/', '/es/gracias/', '/en/', '/en/donate/', '/en/cuba/', '/en/transparency/', '/en/thank-you/'];
+const paths = ['/', '/dona/', '/cuba/', '/el-bloqueo/', '/staffetta/', '/trasparenza/', '/grazie/', '/es/', '/es/dona/', '/es/cuba/', '/es/el-bloqueo/', '/es/relevos/', '/es/transparencia/', '/es/gracias/', '/en/', '/en/donate/', '/en/cuba/', '/en/el-bloqueo/', '/en/relay/', '/en/transparency/', '/en/thank-you/'];
 const widths = [320, 375, 768, 1440];
 const browser = await chromium.launch();
 let bad = 0;

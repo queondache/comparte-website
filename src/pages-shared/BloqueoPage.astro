@@ -1,0 +1,117 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Block from '../components/Block.astro';
+import { t, routes, type Lang } from '../i18n';
+import night from '../assets/photos/cuba-florida-notte.webp';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const d = t(lang);
+const b = d.bloqueoPage;
+---
+<Base lang={lang} pageKey="bloqueo" title={d.meta.bloqueoTitle} description={d.meta.bloqueoDescription} ogImage="/og/bloqueo.jpg">
+  <section class="night" aria-labelledby="bloqueo-h1">
+    <div class="night-text">
+      <h1 id="bloqueo-h1" class="display">{b.title}</h1>
+      <p class="lead">{b.lead}</p>
+      <div class="btns"><a class="btn btn--solid-orange" href={b.url} target="_blank" rel="noopener">{b.cta}<span class="visually-hidden"> {d.ui.newTab}</span></a></div>
+    </div>
+    <figure>
+      <div class="sky">
+        <Image src={night} alt={b.photoAlt} widths={[800, 1400, 2000]} sizes="(min-width: 768px) 100vw, 170vw" loading="eager" fetchpriority="high" />
+        <span class="place place--florida" aria-hidden="true">{b.labelFlorida}</span>
+        <span class="place place--cuba" aria-hidden="true">{b.labelCuba}</span>
+      </div>
+      <figcaption>{b.credit}</figcaption>
+    </figure>
+  </section>
+
+  <Block color="cream" labelledby="facts-title">
+    <h2 id="facts-title">{b.factsTitle}</h2>
+    <ul class="facts">
+      {b.facts.map((f) => (
+        <li>
+          <p class="fact-value">{f.value}</p>
+          <div>
+            <p class="fact-text">{f.text}</p>
+            <p class="fact-source">{d.ui.source}: <a href={f.url} target="_blank" rel="noopener">{f.source}<span class="visually-hidden"> {d.ui.newTab}</span></a></p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </Block>
+
+  <Block color="blue" labelledby="find-title">
+    <h2 id="find-title">{b.findTitle}</h2>
+    <ul class="doors">
+      {b.find.map((f) => (
+        <li>
+          <a href={f.url} target="_blank" rel="noopener">
+            <span class="door-name">{f.name}<span class="visually-hidden"> {d.ui.newTab}</span></span>
+            <span class="door-text">{f.text}</span>
+            <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path d="M7 25 25 7M10 7h15v15" /></svg>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </Block>
+
+  <Block color="pink" labelledby="why-title">
+    <div class="why">
+      <h2 id="why-title">{b.whyTitle}</h2>
+      <div>
+        <p class="lead">{b.why}</p>
+        <div class="btns"><a class="btn" href={routes[lang].cuba}>{b.whyCta}</a></div>
+      </div>
+    </div>
+  </Block>
+
+  <Block color="orange" labelledby="end-title">
+    <h2 id="end-title" class="end">{b.endTitle}</h2>
+    <a class="btn btn--solid-ink" href={b.url} target="_blank" rel="noopener">{b.cta}<span class="visually-hidden"> {d.ui.newTab}</span></a>
+  </Block>
+</Base>
+<style>
+  /* Il nero è quello del cielo nella foto: testo e immagine sono una sola superficie */
+  .night { background: #000; color: var(--white); overflow: clip; }
+  .night-text { position: relative; z-index: 1; padding: clamp(40px, 6vw, 88px) var(--gutter) 0; max-width: calc(var(--max) + 2 * var(--gutter)); margin: 0 auto; }
+  .night-text .display { max-width: 12ch; text-wrap: balance; }
+  .night-text .lead { margin: 28px 0 0; text-wrap: pretty; }
+  .night-text .btns { margin-top: 32px; }
+  .night figure { margin: 0; position: relative; }
+  .sky { position: relative; width: 170%; margin-left: -56%; margin-top: -24%; }
+  .sky img { width: 100%; -webkit-mask-image: linear-gradient(transparent 4%, #000 26%); mask-image: linear-gradient(transparent 4%, #000 26%); }
+  .place { position: absolute; font-weight: 700; font-size: clamp(16px, 1.6vw, 26px); }
+  .place--florida { left: 45%; top: 60%; }
+  .place--cuba { left: 63%; top: 39%; }
+  .night figcaption { position: absolute; right: var(--gutter); bottom: 16px; font-size: var(--fs-small); }
+  @media (min-width: 768px) {
+    .sky { width: 100%; margin-left: 0; margin-top: -17%; }
+  }
+
+  .facts { list-style: none; margin: 0; padding: 0; }
+  .facts li { display: grid; gap: 20px 48px; padding: 32px 0; border-top: 2px solid currentColor; }
+  .fact-value { margin: 0; font-size: var(--fs-stat); font-weight: 800; line-height: .9; letter-spacing: -.04em; }
+  .fact-text { margin: 0 0 12px; font-size: clamp(20px, .8vw + 16px, 28px); line-height: 1.35; font-weight: 500; max-width: 34ch; text-wrap: pretty; }
+  .fact-source { margin: 0; font-size: var(--fs-small); }
+  @media (min-width: 768px) { .facts li { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; } }
+
+  .doors { list-style: none; margin: 0; padding: 0; }
+  .doors a { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px 32px; padding: 28px 0; border-top: 2px solid currentColor; text-decoration: none; }
+  .door-name { font-size: clamp(28px, 2.4vw + 16px, 52px); font-weight: 800; line-height: 1.05; letter-spacing: -.03em; }
+  .door-text { grid-row: 2; max-width: 44ch; }
+  .doors svg { grid-column: 2; grid-row: 1; transition: transform .3s cubic-bezier(.16, 1, .3, 1); }
+  .doors a:hover, .doors a:focus-visible { color: var(--accent); }
+  .doors a:hover svg { transform: translate(6px, -6px); }
+  @media (min-width: 960px) {
+    .doors a { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr) auto; }
+    .door-text { grid-row: 1; grid-column: 2; }
+    .doors svg { grid-column: 3; }
+  }
+
+  .why { display: grid; gap: 0 48px; }
+  .why .lead { margin-top: 0; }
+  @media (min-width: 960px) { .why { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+  .end { max-width: 16ch; text-wrap: balance; }
+  @media (prefers-reduced-motion: reduce) { .doors svg { transition: none; } }
+</style>

@@ -6,7 +6,7 @@ import Stat from '../components/Stat.astro';
 import DonateBlock from '../components/DonateBlock.astro';
 import Faq from '../components/Faq.astro';
 import Newsletter from '../components/Newsletter.astro';
-import { t, routes, type Lang } from '../i18n';
+import { t, routes, site, type Lang } from '../i18n';
 import hero from '../assets/photos/hero.jpg';
 import about from '../assets/photos/chi-siamo.jpg';
 
@@ -31,6 +31,14 @@ const galleryImgs = Object.entries(gallery)
     </div>
     <Image src={hero} alt={d.hero.imgAlt} widths={[640, 1024, 1600]} sizes="(min-width: 1320px) 1320px, 100vw" class="hero-img" loading="eager" fetchpriority="high" />
   </Block>
+
+  {site.relay.open && (
+    <Block id="staffetta" color="pink" labelledby="staffetta-title">
+      <h2 id="staffetta-title">{d.homeStaffetta.title}</h2>
+      <p class="lead">{d.homeStaffetta.text}</p>
+      <div class="btns"><a class="btn btn--solid-ink" href={routes[lang].staffetta}>{d.homeStaffetta.cta}</a></div>
+    </Block>
+  )}
 
   <section id="perche-educazione" aria-labelledby="numbers-title">
     {lang === 'es' && <span id="por-que-educacion" aria-hidden="true"></span>}
@@ -67,7 +75,8 @@ const galleryImgs = Object.entries(gallery)
     <h2 id="cuba-title">{d.cuba.title}</h2>
     <p class="lead">{d.cuba.text}</p>
     <div class="btns">
-      <a class="btn btn--solid-orange" href={routes[lang].cuba}>{d.cuba.ctaBloqueo}</a>
+      <a class="btn btn--solid-orange" href={routes[lang].bloqueo}>{d.cuba.ctaBloqueo}</a>
+      <a class="btn" href={routes[lang].cuba}>{d.cuba.ctaCuba}</a>
       <a class="btn" href="#dona">{d.cuba.ctaDona}</a>
     </div>
   </Block>
