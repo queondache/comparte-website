@@ -26,7 +26,7 @@ for (const lang of LANGS) {
   });
 
   test(`${lang}: ogni invito della staffetta apre un'email a info@comparte.it già compilata`, () => {
-    const mails = page(PAGES[lang].staffetta).querySelectorAll('main a.btn').map((a) => a.getAttribute('href')).filter((h) => !h.startsWith('#'));
+    const mails = page(PAGES[lang].staffetta).querySelectorAll('main a.btn').map((a) => a.getAttribute('href')).filter((h) => h.startsWith('mailto:'));
     assert.equal(mails.length, 7);
     for (const m of mails) {
       const u = new URL(m.replace(/&amp;/g, '&'));
@@ -49,6 +49,13 @@ for (const lang of LANGS) {
     assert.ok(note.querySelector('a[href="https://www.openstreetmap.org/copyright"]'));
     assert.match(note.text, /2026/);
     assert.match(note.text, /deve ancora confermare|todavía debe confirmar|have yet to confirm/);
+  });
+
+  test(`${lang}: in fondo alla staffetta c'è Luca Fulgaro con il link al suo sito`, () => {
+    const p = page(PAGES[lang].staffetta);
+    const links = p.querySelectorAll('.coach a').map((a) => a.getAttribute('href'));
+    assert.deepEqual(links, ['https://www.fulgarocorpoemente.it/']);
+    assert.match(p.querySelector('.coach').text, /Luca Fulgaro/);
   });
 
   test(`${lang}: la staffetta non pubblica prezzi`, () => {

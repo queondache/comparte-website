@@ -91,6 +91,16 @@ const kmValue = (km: string) => Number(km.replace(',', '.'));
     <p class="official">{s.official} <a href={site.relay.rulesUrl} target="_blank" rel="noopener">{s.officialCta}<span class="visually-hidden"> {d.ui.newTab}</span></a></p>
   </Block>
 
+  <Block color="pink" labelledby="coach-title">
+    <div class="coach">
+      <h2 id="coach-title">{s.coachTitle}</h2>
+      <div>
+        <p class="lead">{s.coachText}</p>
+        <a class="btn btn--solid-ink" href={site.relay.coachUrl} target="_blank" rel="noopener">{s.coachCta}<span class="visually-hidden"> {d.ui.newTab}</span></a>
+      </div>
+    </div>
+  </Block>
+
   <Block color="orange" labelledby="end-title">
     <div class="finale">
       <div>
@@ -165,6 +175,10 @@ const kmValue = (km: string) => Number(km.replace(',', '.'));
   .where-links a { display: inline-flex; align-items: center; min-height: 48px; text-underline-offset: 4px; }
   @media (min-width: 960px) { .where { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
   .official { margin: 48px 0 0; max-width: 62ch; }
+  .coach h2 { margin: 0; max-width: 12ch; text-wrap: balance; }
+  .coach { display: grid; gap: 32px 64px; align-items: end; }
+  .coach .lead { margin: 0 0 32px; font-weight: 500; text-wrap: pretty; }
+  @media (min-width: 960px) { .coach { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   .end { max-width: 14ch; text-wrap: balance; }
   .finale { display: grid; gap: 56px; align-items: center; }
   .finale svg { width: 100%; height: auto; fill: none; stroke: var(--ink); stroke-width: 7; stroke-linejoin: round; stroke-linecap: round; }
