@@ -51,11 +51,13 @@ for (const lang of LANGS) {
     assert.match(note.text, /deve ancora confermare|todavía debe confirmar|have yet to confirm/);
   });
 
-  test(`${lang}: in fondo alla staffetta c'è Luca Fulgaro con il link al suo sito`, () => {
+  test(`${lang}: dopo «Come si partecipa» c'è Luca Fulgaro con il link al suo sito`, () => {
     const p = page(PAGES[lang].staffetta);
     const links = p.querySelectorAll('.coach a').map((a) => a.getAttribute('href'));
     assert.deepEqual(links, ['https://www.fulgarocorpoemente.it/']);
     assert.match(p.querySelector('.coach').text, /Luca Fulgaro/);
+    const order = p.querySelectorAll('main h2').map((h) => h.getAttribute('id'));
+    assert.equal(order.indexOf('coach-title'), order.indexOf('how-title') + 1);
   });
 
   test(`${lang}: la staffetta non pubblica prezzi`, () => {
