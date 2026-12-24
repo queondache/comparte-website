@@ -71,6 +71,16 @@ const kmValue = (km: string) => Number(km.replace(',', '.'));
     </div>
   </Block>
 
+  <Block color="pink" labelledby="coach-title">
+    <div class="coach">
+      <h2 id="coach-title">{s.coachTitle}</h2>
+      <div>
+        <p class="lead">{s.coachText}</p>
+        <a class="btn btn--solid-ink" href={site.relay.coachUrl} target="_blank" rel="noopener">{s.coachCta}<span class="visually-hidden"> {d.ui.newTab}</span></a>
+      </div>
+    </div>
+  </Block>
+
   <Block color="blue" labelledby="where-title">
     <div class="where">
       <div>
@@ -89,16 +99,6 @@ const kmValue = (km: string) => Number(km.replace(',', '.'));
   <Block color="cream" labelledby="faq-title">
     <Faq lang={lang} title={s.faqTitle} list={s.faq} />
     <p class="official">{s.official} <a href={site.relay.rulesUrl} target="_blank" rel="noopener">{s.officialCta}<span class="visually-hidden"> {d.ui.newTab}</span></a></p>
-  </Block>
-
-  <Block color="pink" labelledby="coach-title">
-    <div class="coach">
-      <h2 id="coach-title">{s.coachTitle}</h2>
-      <div>
-        <p class="lead">{s.coachText}</p>
-        <a class="btn btn--solid-ink" href={site.relay.coachUrl} target="_blank" rel="noopener">{s.coachCta}<span class="visually-hidden"> {d.ui.newTab}</span></a>
-      </div>
-    </div>
   </Block>
 
   <Block color="orange" labelledby="end-title">
