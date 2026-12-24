@@ -1,6 +1,6 @@
 # Stato Comparte
 
-**In produzione:** sito Astro con pagine El Bloqueo e staffetta (PR #9) e mappa animata del percorso (PR #11), dal 23/12/2026.
+**In produzione:** sito Astro con pagine El Bloqueo e staffetta (PR #9) e mappa animata del percorso (PR #11), dal 23/12/2026; blocco su Luca Fulgaro in fondo alla staffetta (PR #12), dal 24/12/2026.
 
 **Prossimo passo:** a febbraio 2027 ricontrollare percorso e punti di cambio su runromethemarathon.com. Se cambiano, aggiornare `scripts/percorso/strade.txt` e rigenerare `src/data/percorso.json`.
 
