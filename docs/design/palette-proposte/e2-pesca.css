@@ -1,0 +1,8 @@
+/* E2 · terzo colore pesca
+   Viola: testate. Lilla: storie e contatti. Salvia: Cuba, dati, allenatore. Terzo colore: donare e partecipare. */
+:root{--blue:#473C5F;--orange:#F3C9B1;--pink:#D9CFE8;--cream:#FAF8F3;--ink:#262133;--accent:#F2BFA3;--sage:#CFD8C2}
+.btn--solid-orange{background:#EBA583;border-color:#EBA583}
+#cuba,.stats-row>:first-child,[aria-labelledby=coach-title]{background:var(--sage);color:var(--ink)}#cuba .accent{color:inherit}
+#cuba .btn--solid-orange{background:var(--ink);border-color:var(--ink);color:var(--white)}
+#impatto{background:var(--blue)}
+.line--2{stroke:#9079BC!important}.line--3{stroke:#C46C40!important}
