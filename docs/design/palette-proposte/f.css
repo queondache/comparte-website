@@ -1,0 +1,6 @@
+/* F · Tutto lilla: il lilla apre ogni pagina, testi scuri; pesca e terracotta scaldano */
+:root{--blue:#4C3B62;--orange:#F1DCCB;--pink:#E7E0F0;--cream:#FBF8F4;--ink:#2A2236;--accent:#EDC4A6}
+.block--blue:not(.leg):not(.picker *){background:#CBBEE0;color:var(--ink)}.block--blue:not(.leg) .accent{color:var(--blue)}
+.btn--solid-orange,.picker .block--orange,.leg.block--orange{background:#DE8A61}.btn--solid-orange{border-color:#DE8A61}
+#impatto{background:var(--blue)}
+.line--2{stroke:#957FBF!important}.line--3{stroke:#C46C40!important}
