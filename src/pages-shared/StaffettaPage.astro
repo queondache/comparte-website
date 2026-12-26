@@ -18,8 +18,8 @@ const mail = (leg?: string) => {
   const body = leg ? s.mailBody.replace(/\n$/, ` ${leg}\n`) : s.mailBody;
   return `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.replace(/\n/g, '\r\n'))}`;
 };
-// Stessi colori delle quattro linee sulla mappa
-const colors = ['blue', 'pink', 'orange', 'ink'];
+// Stesse tinte delle quattro linee sulla mappa
+const colors = ['violet', 'lilac', 'sky', 'ink'];
 const places = [s.legs[0].from, ...s.legs.map((l) => l.to)];
 const [bx, by, bw, bh] = course.box;
 const kmValue = (km: string) => Number(km.replace(',', '.'));
@@ -27,7 +27,7 @@ const kmValue = (km: string) => Number(km.replace(',', '.'));
 <Base lang={lang} pageKey="staffetta" title={d.meta.staffettaTitle} description={d.meta.staffettaDescription} ogImage="/og/staffetta.jpg">
   <!-- La mappa resta ferma mentre testata e frazioni le scorrono accanto (sotto, su telefono) -->
   <div class="race">
-    <section class="block--orange start" aria-labelledby="staffetta-h1">
+    <section class="block--sky start" aria-labelledby="staffetta-h1">
       <h1 id="staffetta-h1" class="display title">{s.title}</h1>
       <p class="lead intro">{s.lead}</p>
       <div class="btns"><a class="btn btn--solid-ink" href={mail()}>{s.cta}</a></div>
@@ -71,7 +71,7 @@ const kmValue = (km: string) => Number(km.replace(',', '.'));
     </div>
   </Block>
 
-  <Block color="pink" labelledby="coach-title">
+  <Block color="sage" labelledby="coach-title">
     <div class="coach">
       <h2 id="coach-title">{s.coachTitle}</h2>
       <div>
@@ -81,7 +81,7 @@ const kmValue = (km: string) => Number(km.replace(',', '.'));
     </div>
   </Block>
 
-  <Block color="blue" labelledby="where-title">
+  <Block color="violet" labelledby="where-title">
     <div class="where">
       <div>
         <h2 id="where-title">{s.whereTitle}</h2>
@@ -101,7 +101,7 @@ const kmValue = (km: string) => Number(km.replace(',', '.'));
     <p class="official">{s.official} <a href={site.relay.rulesUrl} target="_blank" rel="noopener">{s.officialCta}<span class="visually-hidden"> {d.ui.newTab}</span></a></p>
   </Block>
 
-  <Block color="orange" labelledby="end-title">
+  <Block color="sky" labelledby="end-title">
     <div class="finale">
       <div>
         <h2 id="end-title" class="end">{s.endTitle}</h2>
