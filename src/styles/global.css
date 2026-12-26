@@ -33,6 +33,9 @@ h3, .h3 { font-size: var(--fs-h3); font-weight: 700; line-height: 1.2; margin: 0
 .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 28px; border-radius: 999px; font-weight: 700; text-decoration: none; border: 2px solid currentColor; }
 .btn--solid-honey { background: var(--honey); color: var(--ink); border-color: var(--honey); }
 .btn--solid-ink { background: var(--ink); color: var(--white); border-color: var(--ink); }
+/* Il contorno di focus cade sul fondo, non sul bottone: deve staccare da quello */
+.btn--solid-ink:focus-visible, .header-cta:focus-visible, .skip:focus-visible { outline-color: var(--ink); }
+.btn--solid-honey:not(.header-cta):focus-visible { outline-color: var(--white); }
 .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 40px; }
 
 .grid-3 { display: grid; gap: 40px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
