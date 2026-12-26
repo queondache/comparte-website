@@ -5,5 +5,6 @@
 **Prossimo passo:** a febbraio 2027 ricontrollare percorso e punti di cambio su runromethemarathon.com. Se cambiano, aggiornare `scripts/percorso/strade.txt` e rigenerare `src/data/percorso.json`.
 
 **Aperto**
+- Colori più pacati: tre proposte (A Terra, B Laguna, C Petén) in `docs/design/palette-proposte/`, ramo `design/palette`. Andrea deve scegliere, poi si applicano ai token.
 - Dopo il 14/03/2027: `relay.open` a `false` in `src/data/site.json` e decidere cosa mostra la pagina staffetta.
 - Newsletter: ramo `feat/mailchimp-form`.

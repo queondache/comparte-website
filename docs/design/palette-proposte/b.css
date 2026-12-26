@@ -1,0 +1,8 @@
+/* B · Laguna: quasi tutto chiaro, una sola famiglia di blu; l'arancio resta solo per donare */
+:root{--blue:#234A5E;--orange:#E9E2D5;--pink:#D3DFE1;--cream:#FAF9F5;--ink:#182A34;--accent:#F0B995}
+.btn--solid-orange{background:#DE8453;border-color:#DE8453}
+#cuba{background:var(--pink);color:var(--ink)}#cuba .accent{color:inherit}
+#impatto{background:var(--blue)}
+#faq.block--blue{background:var(--orange);color:var(--ink)}#faq .accent{color:inherit}
+.line--2{stroke:#5F93A3!important}.line--3{stroke:#D0703F!important}
+.picker .block--orange,.leg.block--orange{background:#DE8453}
