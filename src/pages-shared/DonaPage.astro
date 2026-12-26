@@ -9,11 +9,11 @@ const { lang } = Astro.props;
 const d = t(lang);
 ---
 <Base lang={lang} pageKey="dona" title={d.meta.donaTitle} description={d.meta.donaDescription}>
-  <Block color="blue" labelledby="dona-h1">
+  <Block color="violet" labelledby="dona-h1">
     <h1 id="dona-h1" class="display">{d.donaPage.title}</h1>
     <p class="lead">{d.donaPage.intro}</p>
   </Block>
-  <Block color="orange" labelledby="donate-title">
+  <Block color="sky" labelledby="donate-title">
     <DonateBlock lang={lang} showAllWays={false} steps={d.donaPage.fiveSteps} />
     <p><a href={routes[lang].trasparenza}>{d.donaPage.report}</a></p>
   </Block>

@@ -1,7 +1,0 @@
-/* E · Lavanda e salvia: viola melanzana per gli scuri, lilla e salvia per i chiari, miele per i bottoni */
-:root{--blue:#473C5F;--orange:#CFD8C2;--pink:#D9CFE8;--cream:#FAF8F3;--ink:#262133;--accent:#EBCB8F}
-.btn--solid-orange{background:#E6C07A;border-color:#E6C07A}
-#cuba{background:var(--pink);color:var(--ink)}#cuba .accent{color:inherit}
-#cuba .btn--solid-orange{background:var(--ink);border-color:var(--ink);color:var(--white)}
-#impatto{background:var(--blue)}
-.line--2{stroke:#9079BC!important}.line--3{stroke:#6F8B5A!important}

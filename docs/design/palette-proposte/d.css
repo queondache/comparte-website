@@ -1,7 +1,0 @@
-/* D · Glicine: il blu di Comparte con lilla e sabbia; albicocca solo su bottoni e dettagli */
-:root{--blue:#2F4763;--orange:#EFE7DB;--pink:#D3C9E4;--cream:#FBF9F6;--ink:#1F2538;--accent:#F0BE9B}
-.btn--solid-orange,.picker .block--orange,.leg.block--orange{background:#E29A6C}.btn--solid-orange{border-color:#E29A6C}
-#cuba{background:var(--pink);color:var(--ink)}#cuba .accent{color:inherit}
-#impatto{background:var(--blue)}
-#faq.block--blue{background:var(--orange);color:var(--ink)}#faq .accent{color:inherit}
-.line--2{stroke:#8E78B8!important}.line--3{stroke:#C27443!important}

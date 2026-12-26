@@ -1,8 +1,0 @@
-/* E1 · terzo colore miele
-   Viola: testate. Lilla: storie e contatti. Salvia: Cuba, dati, allenatore. Terzo colore: donare e partecipare. */
-:root{--blue:#473C5F;--orange:#F0D79B;--pink:#D9CFE8;--cream:#FAF8F3;--ink:#262133;--accent:#EBCB8F;--sage:#CFD8C2}
-.btn--solid-orange{background:#E9C376;border-color:#E9C376}
-#cuba,.stats-row>:first-child,[aria-labelledby=coach-title]{background:var(--sage);color:var(--ink)}#cuba .accent{color:inherit}
-#cuba .btn--solid-orange{background:var(--ink);border-color:var(--ink);color:var(--white)}
-#impatto{background:var(--blue)}
-.line--2{stroke:#9079BC!important}.line--3{stroke:#A97A22!important}

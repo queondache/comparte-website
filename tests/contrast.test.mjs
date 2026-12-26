@@ -21,11 +21,18 @@ const ratio = (a, b) => {
 
 // Coppie testo/fondo usate nei blocchi (spec, Design system)
 const PAIRS = [
-  ['ink', 'orange'], ['ink', 'pink'], ['ink', 'cream'],
-  ['white', 'blue'], ['accent', 'blue'], ['white', 'ink'], ['accent', 'ink'],
+  ['ink', 'sky'], ['ink', 'lilac'], ['ink', 'sage'], ['ink', 'honey'], ['ink', 'cream'],
+  ['white', 'violet'], ['accent', 'violet'], ['white', 'ink'], ['accent', 'ink'],
 ];
 for (const [fg, bg] of PAIRS) {
   test(`contrasto ${fg} su ${bg} ≥ 4.5`, () => {
     assert.ok(ratio(token(fg), token(bg)) >= 4.5, `${fg}/${bg} = ${ratio(token(fg), token(bg)).toFixed(2)}`);
+  });
+}
+
+// Linee della mappa della staffetta su fondo chiaro
+for (const line of ['violet', 'lilac-deep', 'sky-deep', 'ink']) {
+  test(`linea ${line} su cream ≥ 3`, () => {
+    assert.ok(ratio(token(line), token('cream')) >= 3);
   });
 }

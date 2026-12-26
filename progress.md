@@ -5,6 +5,6 @@
 **Prossimo passo:** a febbraio 2027 ricontrollare percorso e punti di cambio su runromethemarathon.com. Se cambiano, aggiornare `scripts/percorso/strade.txt` e rigenerare `src/data/percorso.json`.
 
 **Aperto**
-- Colori più pacati: Andrea ha scelto la famiglia E (lavanda e salvia) con un terzo colore. Deve scegliere tra E1 miele, E2 pesca, E3 celeste (`docs/design/palette-proposte/`, ramo `design/palette`), poi si applica ai token.
+- Colori: palette scelta da Andrea il 26/12/2026 (E3: viola, lilla, salvia, celeste, miele per i bottoni), applicata sul ramo `design/palette`. Attende l'ok per andare online. Le altre proposte sono nella storia del ramo.
 - Dopo il 14/03/2027: `relay.open` a `false` in `src/data/site.json` e decidere cosa mostra la pagina staffetta.
 - Newsletter: ramo `feat/mailchimp-form`.

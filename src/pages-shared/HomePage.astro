@@ -21,19 +21,19 @@ const galleryImgs = Object.entries(gallery)
   .map(([, m]) => m.default);
 ---
 <Base lang={lang} pageKey="home" title={d.meta.homeTitle} description={d.meta.homeDescription}>
-  <Block id="hero" color="blue" labelledby="hero-title">
+  <Block id="hero" color="violet" labelledby="hero-title">
     <p class="eyebrow">{d.hero.eyebrow}</p>
     <h1 id="hero-title" class="display">{d.hero.title}</h1>
     <p class="lead">{d.hero.subtitle}</p>
     <div class="btns">
-      <a class="btn btn--solid-orange" href={d.hero.ctaPrimaryHref}>{d.hero.ctaPrimary}</a>
+      <a class="btn btn--solid-honey" href={d.hero.ctaPrimaryHref}>{d.hero.ctaPrimary}</a>
       <a class="btn" href={d.hero.ctaSecondaryHref}>{d.hero.ctaSecondary}</a>
     </div>
     <Image src={hero} alt={d.hero.imgAlt} widths={[640, 1024, 1600]} sizes="(min-width: 1320px) 1320px, 100vw" class="hero-img" loading="eager" fetchpriority="high" />
   </Block>
 
   {site.relay.open && (
-    <Block id="staffetta" color="pink" labelledby="staffetta-title">
+    <Block id="staffetta" color="lilac" labelledby="staffetta-title">
       <h2 id="staffetta-title">{d.homeStaffetta.title}</h2>
       <p class="lead">{d.homeStaffetta.text}</p>
       <div class="btns"><a class="btn btn--solid-ink" href={routes[lang].staffetta}>{d.homeStaffetta.cta}</a></div>
@@ -46,7 +46,7 @@ const galleryImgs = Object.entries(gallery)
     <div class="block block--cream"><div class="inner"><h2 id="numbers-title">{d.numbers.title}</h2></div></div>
     <div class="stats-row">
       {d.numbers.items.map((it, i) => (
-        <div class={`block ${i === 1 ? 'block--pink' : 'block--orange'}`}>
+        <div class={`block block--${['sage', 'lilac', 'sky'][i]}`}>
           <Stat value={it.value} text={it.text} source={it.source} url={it.url} sourceLabel={d.ui.source} newTab={d.ui.newTab} />
         </div>
       ))}
@@ -70,18 +70,18 @@ const galleryImgs = Object.entries(gallery)
     </div>
   </Block>
 
-  <Block id="cuba" color="blue" labelledby="cuba-title">
-    <p class="eyebrow accent">{d.cuba.eyebrow}</p>
+  <Block id="cuba" color="sage" labelledby="cuba-title">
+    <p class="eyebrow">{d.cuba.eyebrow}</p>
     <h2 id="cuba-title">{d.cuba.title}</h2>
     <p class="lead">{d.cuba.text}</p>
     <div class="btns">
-      <a class="btn btn--solid-orange" href={routes[lang].bloqueo}>{d.cuba.ctaBloqueo}</a>
+      <a class="btn btn--solid-ink" href={routes[lang].bloqueo}>{d.cuba.ctaBloqueo}</a>
       <a class="btn" href={routes[lang].cuba}>{d.cuba.ctaCuba}</a>
       <a class="btn" href="#dona">{d.cuba.ctaDona}</a>
     </div>
   </Block>
 
-  <Block id="impatto" color="ink" labelledby="impact-title">
+  <Block id="impatto" color="violet" labelledby="impact-title">
     {lang === 'es' && <span id="impacto" aria-hidden="true"></span>}
     {lang === 'en' && <span id="impact" aria-hidden="true"></span>}
     <h2 id="impact-title">{d.impact.title}</h2>
@@ -105,7 +105,7 @@ const galleryImgs = Object.entries(gallery)
     </div>
   </Block>
 
-  <Block color="orange" labelledby="donate-title">
+  <Block color="sky" labelledby="donate-title">
     {lang === 'es' && <span id="cinco-x-mil" aria-hidden="true"></span>}
     {lang === 'en' && <span id="five-x-thousand" aria-hidden="true"></span>}
     <DonateBlock lang={lang} />
@@ -126,11 +126,11 @@ const galleryImgs = Object.entries(gallery)
     </div>
   </Block>
 
-  <Block id="faq" color="blue" labelledby="faq-title">
+  <Block id="faq" color="violet" labelledby="faq-title">
     <Faq lang={lang} limit={d.faq.homeCount} />
   </Block>
 
-  <Block id="newsletter" color="pink" labelledby="newsletter-title">
+  <Block id="newsletter" color="lilac" labelledby="newsletter-title">
     {/* L'id inglese "newsletter" coincide già con quello storico EN: nessun alias serve lì */}
     {lang === 'es' && <span id="boletin" aria-hidden="true"></span>}
     <Newsletter lang={lang} />

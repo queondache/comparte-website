@@ -1,7 +1,0 @@
-/* C · Petén: verde bosco, salvia e miele */
-:root{--blue:#33503F;--orange:#E3C587;--pink:#C6D0B4;--cream:#F7F4EA;--ink:#1F2923;--accent:#E9CD92}
-#cuba{background:var(--pink);color:var(--ink)}#cuba .accent{color:inherit}
-#impatto{background:var(--blue)}
-#staffetta{background:var(--cream)}
-.line--2{stroke:#78905A!important}.line--3{stroke:#A97A22!important}
-#cuba .btn--solid-orange{background:var(--ink);border-color:var(--ink);color:var(--white)}

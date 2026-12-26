@@ -1,12 +1,19 @@
-/* Token del design "manifesto": colori e scala tipografica unica */
+/* Token: palette "lavanda e salvia" e scala tipografica unica.
+   Ogni colore ha un compito: violet testate e risultati, lilac inviti e contatti,
+   sage Cuba e allenatore, sky donare e partecipare, honey solo bottoni e dettagli. */
 :root {
-  --blue: #1A4A6B;
-  --orange: #E8621A;
-  --pink: #D4547A;
-  --cream: #F5EFE0;
-  --ink: #1C1612;
+  --violet: #473C5F;
+  --lilac: #D9CFE8;
+  --sage: #CFD8C2;
+  --sky: #BDD3DF;
+  --honey: #E9C376;
+  --cream: #FAF8F3;
+  --ink: #262133;
   --white: #FFFFFF;
-  --accent: #FFB27A;
+  --accent: #EBCB8F;
+  /* Versioni scure di lilac e sky: tratti sottili su cream (contrasto almeno 3:1) */
+  --lilac-deep: #9079BC;
+  --sky-deep: #4A87A0;
 
   --font: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
   --fs-display: clamp(36px, 6vw + 18px, 120px);

@@ -14,9 +14,10 @@ a { color: inherit; }
 /* Blocchi a tutta larghezza */
 .block { padding: var(--block-pad) var(--gutter); }
 .block > .inner { max-width: var(--max); margin: 0 auto; }
-.block--blue { background: var(--blue); color: var(--white); }
-.block--orange { background: var(--orange); color: var(--ink); }
-.block--pink { background: var(--pink); color: var(--ink); }
+.block--violet { background: var(--violet); color: var(--white); }
+.block--sky { background: var(--sky); color: var(--ink); }
+.block--lilac { background: var(--lilac); color: var(--ink); }
+.block--sage { background: var(--sage); color: var(--ink); }
 .block--cream { background: var(--cream); color: var(--ink); }
 .block--ink { background: var(--ink); color: var(--white); }
 
@@ -30,7 +31,7 @@ h3, .h3 { font-size: var(--fs-h3); font-weight: 700; line-height: 1.2; margin: 0
 
 /* Bottoni a pillola */
 .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 28px; border-radius: 999px; font-weight: 700; text-decoration: none; border: 2px solid currentColor; }
-.btn--solid-orange { background: var(--orange); color: var(--ink); border-color: var(--orange); }
+.btn--solid-honey { background: var(--honey); color: var(--ink); border-color: var(--honey); }
 .btn--solid-ink { background: var(--ink); color: var(--white); border-color: var(--ink); }
 .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 40px; }
 

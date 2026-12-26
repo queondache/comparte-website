@@ -11,7 +11,7 @@ const d = t(lang);
 const c = d.cubaPage;
 ---
 <Base lang={lang} pageKey="cuba" title={d.meta.cubaTitle} description={d.meta.cubaDescription} ogImage="/og/cuba.jpg">
-  <Block color="blue" labelledby="cuba-h1">
+  <Block color="violet" labelledby="cuba-h1">
     <p class="eyebrow accent">{d.cuba.eyebrow}</p>
     <h1 id="cuba-h1" class="display">{c.title}</h1>
     <Image src={photo} alt={c.photoAlt} widths={[640, 1200, 2000]} sizes="100vw" class="cuba-img" loading="eager" fetchpriority="high" />
@@ -25,9 +25,9 @@ const c = d.cubaPage;
   </Block>
   <Block color="ink">
     <p class="lead">{c.bloqueoText}</p>
-    <p><a class="btn btn--solid-orange" href="https://elbloqueo.it/" target="_blank" rel="noopener">{c.bloqueoCta}<span class="visually-hidden"> {d.ui.newTab}</span></a></p>
+    <p><a class="btn btn--solid-honey" href="https://elbloqueo.it/" target="_blank" rel="noopener">{c.bloqueoCta}<span class="visually-hidden"> {d.ui.newTab}</span></a></p>
   </Block>
-  <Block color="orange" labelledby="donate-title">
+  <Block color="sky" labelledby="donate-title">
     <DonateBlock lang={lang} />
   </Block>
 </Base>
